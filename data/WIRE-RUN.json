@@ -1,5 +1,5 @@
 {
-  "ran": "2026-12-26T08:19:57.303Z",
+  "ran": "2026-12-26T08:28:23.693Z",
   "lan": "192.168.0.4",
   "routed": true,
   "corpus": "C:\\Users\\sjgan\\zod\\data\\demo-corpus",
@@ -10,7 +10,7 @@
       "arrived": true,
       "hops": 1,
       "relay": "000->001",
-      "pid": 8896
+      "pid": 15460
     },
     {
       "to": "011",
@@ -18,7 +18,7 @@
       "arrived": true,
       "hops": 2,
       "relay": "001->011 000->001",
-      "pid": 35004
+      "pid": 10400
     },
     {
       "to": "111",
@@ -26,20 +26,20 @@
       "arrived": true,
       "hops": 3,
       "relay": "011->111 001->011 000->001",
-      "pid": 36868
+      "pid": 21124
     }
   ],
   "overBudgetRefused": true,
   "pids": [
-    23544,
-    8896,
-    23080,
-    35004,
-    35032,
-    34760,
-    23248,
-    36868,
-    2472
+    5384,
+    15460,
+    33508,
+    10400,
+    16408,
+    28352,
+    11240,
+    21124,
+    39932
   ],
   "distinctPids": 9,
   "hello": [
@@ -48,7 +48,7 @@
       "at": 0,
       "addr": "000",
       "label": "000 lexical/local/literal",
-      "pid": 23544,
+      "pid": 5384,
       "docs": 0,
       "passages": 6742,
       "axes": {
@@ -62,7 +62,7 @@
       "at": 1,
       "addr": "001",
       "label": "001 structural/local/literal",
-      "pid": 8896,
+      "pid": 15460,
       "docs": 1,
       "passages": 6742,
       "axes": {
@@ -76,7 +76,7 @@
       "at": 2,
       "addr": "010",
       "label": "010 lexical/global/literal",
-      "pid": 23080,
+      "pid": 33508,
       "docs": 0,
       "passages": 809,
       "axes": {
@@ -90,7 +90,7 @@
       "at": 3,
       "addr": "011",
       "label": "011 structural/global/literal",
-      "pid": 35004,
+      "pid": 10400,
       "docs": 1,
       "passages": 809,
       "axes": {
@@ -104,7 +104,7 @@
       "at": 4,
       "addr": "100",
       "label": "100 lexical/local/compressed",
-      "pid": 35032,
+      "pid": 16408,
       "docs": 0,
       "passages": 6742,
       "axes": {
@@ -118,7 +118,7 @@
       "at": 5,
       "addr": "101",
       "label": "101 structural/local/compressed",
-      "pid": 34760,
+      "pid": 28352,
       "docs": 0,
       "passages": 6742,
       "axes": {
@@ -132,7 +132,7 @@
       "at": 6,
       "addr": "110",
       "label": "110 lexical/global/compressed",
-      "pid": 23248,
+      "pid": 11240,
       "docs": 0,
       "passages": 809,
       "axes": {
@@ -146,7 +146,7 @@
       "at": 7,
       "addr": "111",
       "label": "111 structural/global/compressed",
-      "pid": 36868,
+      "pid": 21124,
       "docs": 1,
       "passages": 809,
       "axes": {
@@ -159,7 +159,7 @@
   "centre": {
     "ok": true,
     "seat": "centre",
-    "pid": 2472,
+    "pid": 39932,
     "corpus": "d586fcefcd286a9aa498dd181567259ee43a87acbcf8d4f76235ad5f6a6f8a28",
     "docs": 3,
     "routed": true
@@ -231,14 +231,14 @@
       "says": "\"“We want you, Hyde,” Mr. Jermyn said. “That is--we shall want you in\nthe event of your joining us, to be our messenger to the West. You will\ntravel continually from Holland to the West of England, generally to the\ncountry near Taunton, but sometimes to Exeter, sometimes still further\nto the West. You will carry letters sewn into the flap of your leather\ntravelling satchel. You will travel alone by your own name, giving out,\nin case any one should ask you, that you are going to one of certain\npeople, whose names will be given to you. There will be no danger to\nyourself; for the persons to whom you will be sent are not suspected;\nindeed one of them is a clergyman. We think that a boy will have less\ndifficulty in getting about the country in its present state than any\nman, provided, of course, that you travel by different routes on each\njourney. If, however, by some extraordinary chance, you should be caught\nwith these letters in your wallet, we shall take steps to bring you off;\nfor we have a good deal of power, in one way or another, by which we\nget things done. Still, it may well fall out, Hyde, in spite of all\nour care, that you will come into the hands of men with whom we have no\ninfluence. If you should, (remember, it is quite possible) you will be\ntransported to serve in one of the Virginian or West Indian plantations.\nThat will be the end of you as far as we are concerned. We shan't\nbe able to help you then. If you think the cause is right, join us,\nprovided that you do not think the risks too great.”\" — pg1274.txt",
       "wire": {
         "pids": [
-          23544,
-          8896,
-          23080,
-          35004,
-          35032,
-          34760,
-          23248,
-          36868
+          5384,
+          15460,
+          33508,
+          10400,
+          16408,
+          28352,
+          11240,
+          21124
         ],
         "down": 0,
         "routed": true,
@@ -262,7 +262,7 @@
           "010->110 000->010",
           "011->111 001->011 000->001"
         ],
-        "centrePid": 2472
+        "centrePid": 39932
       }
     },
     {
@@ -331,14 +331,14 @@
       "says": "\"No more striking instance can be quoted than the admirable chapter about\nthe shipwreck.  It was not always so long as Rabelais made it in the end:\nit was much shorter at first.  As a rule, when an author recasts some\npassage that he wishes to revise, he does so by rewriting the whole, or at\nleast by interpolating passages at one stroke, so to speak.  Nothing of the\nkind is seen here.  Rabelais suppressed nothing, modified nothing; he did\nnot change his plan at all.  What he did was to make insertions, to slip in\nbetween two clauses a new one.  He expressed his meaning in a lengthier\nway, and the former clause is found in its integrity along with the\nadditional one, of which it forms, as it were, the warp.  It was by this\nmethod of touching up the smallest details, by making here and there such\nlittle noticeable additions, that he succeeded in heightening the effect\nwithout either change or loss.  In the end it looks as if he had altered\nnothing, added nothing new, as if it had always been so from the first, and\nhad never been meddled with.\" — pg1200.txt",
       "wire": {
         "pids": [
-          23544,
-          8896,
-          23080,
-          35004,
-          35032,
-          34760,
-          23248,
-          36868
+          5384,
+          15460,
+          33508,
+          10400,
+          16408,
+          28352,
+          11240,
+          21124
         ],
         "down": 0,
         "routed": true,
@@ -362,7 +362,7 @@
           "010->110 000->010",
           "011->111 001->011 000->001"
         ],
-        "centrePid": 2472
+        "centrePid": 39932
       }
     },
     {
@@ -431,14 +431,14 @@
       "says": "I don't have that in my memory.",
       "wire": {
         "pids": [
-          23544,
-          8896,
-          23080,
-          35004,
-          35032,
-          34760,
-          23248,
-          36868
+          5384,
+          15460,
+          33508,
+          10400,
+          16408,
+          28352,
+          11240,
+          21124
         ],
         "down": 0,
         "routed": true,
@@ -462,7 +462,7 @@
           "010->110 000->010",
           "011->111 001->011 000->001"
         ],
-        "centrePid": 2472
+        "centrePid": 39932
       }
     }
   ],
@@ -470,7 +470,7 @@
     {
       "ok": true,
       "at": 0,
-      "pid": 23544,
+      "pid": 5384,
       "served": 3,
       "forwarded": 25,
       "passages": 6742,
@@ -479,7 +479,7 @@
     {
       "ok": true,
       "at": 1,
-      "pid": 8896,
+      "pid": 15460,
       "served": 4,
       "forwarded": 11,
       "passages": 6742,
@@ -488,7 +488,7 @@
     {
       "ok": true,
       "at": 2,
-      "pid": 23080,
+      "pid": 33508,
       "served": 3,
       "forwarded": 3,
       "passages": 809,
@@ -497,7 +497,7 @@
     {
       "ok": true,
       "at": 3,
-      "pid": 35004,
+      "pid": 10400,
       "served": 4,
       "forwarded": 4,
       "passages": 809,
@@ -506,7 +506,7 @@
     {
       "ok": true,
       "at": 4,
-      "pid": 35032,
+      "pid": 16408,
       "served": 3,
       "forwarded": 0,
       "passages": 6742,
@@ -515,7 +515,7 @@
     {
       "ok": true,
       "at": 5,
-      "pid": 34760,
+      "pid": 28352,
       "served": 3,
       "forwarded": 0,
       "passages": 6742,
@@ -524,7 +524,7 @@
     {
       "ok": true,
       "at": 6,
-      "pid": 23248,
+      "pid": 11240,
       "served": 3,
       "forwarded": 0,
       "passages": 809,
@@ -533,7 +533,7 @@
     {
       "ok": true,
       "at": 7,
-      "pid": 36868,
+      "pid": 21124,
       "served": 4,
       "forwarded": 0,
       "passages": 809,
@@ -543,7 +543,7 @@
   "centreStats": {
     "ok": true,
     "seat": "centre",
-    "pid": 2472,
+    "pid": 39932,
     "asked": 3,
     "watcher": {
       "base": [

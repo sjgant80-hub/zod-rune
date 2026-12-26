@@ -41,17 +41,22 @@ export function negative(ctx) {
   const c = obj(ctx);
   const coverage = c01(c.coverage), h = c01(c.h), margin = c01(c.margin), presence = c01(c.slicePresence);
   const groundReadable = c.groundReadable !== false;
+  // WAS AN ANSWER EVEN FORMED? Two of the six components are claims ABOUT an answer — that its quote does not carry the
+  // question, and that the system is confident on thin ground. When no organ spoke there is no answer for either to be about,
+  // and scoring them as if there were asserts a failure that did not happen. A question these files cannot answer is not a
+  // harm; it is an absence, and the components that measure absence — the assumption, and the critical unknown — still apply.
+  const answered = c.answered !== false;
   const comp = {
-    // the quote does not carry the question: severity rises as coverage falls, and we are sure of it (coverage is measured, not guessed)
-    harm: { v: 1 - coverage, support: 1 },
+    // the quote does not carry the question: severity rises as coverage falls, and we are sure of it (coverage is measured)
+    harm: { v: answered ? 1 - coverage : 0, support: 1 },
     // the question's terms are largely absent from this slice: the answer rests on what is not there
     assumption: { v: 1 - presence, support: presence > 0 ? 1 : 0.5 },
     // confident on thin ground — low entropy, high separation, poor coverage: the stable wrong state
-    wrongState: { v: (1 - h) * margin * (1 - coverage), support: 1 },
-    // a sealed verdict is quoted onward
-    persistence: { v: c.willSeal === true ? 0.5 : 0, support: 1 },
-    // an exported receipt is acted on off this machine
-    irreversible: { v: c.willExport === true ? 0.7 : 0, support: 1 },
+    wrongState: { v: answered ? (1 - h) * margin * (1 - coverage) : 0, support: 1 },
+    // a sealed verdict is quoted onward — a sealed REFUSAL carries nothing onward to be wrong about
+    persistence: { v: c.willSeal === true && answered ? 0.5 : 0, support: 1 },
+    // an exported receipt is acted on off this machine — exporting a refusal commits nobody to anything
+    irreversible: { v: c.willExport === true && answered ? 0.7 : 0, support: 1 },
     // the ground could not be read: a critical unknown is severe and, by definition, poorly supported either way
     unknown: { v: groundReadable ? 0 : 1, support: groundReadable ? 1 : 0 },
   };

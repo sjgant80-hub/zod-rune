@@ -1,7 +1,7 @@
 {
  "witness": "v0.6",
- "total": 609,
- "killed": 609,
+ "total": 613,
+ "killed": 613,
  "clean": true,
  "files": {
   "src/addr.mjs": {
@@ -29,8 +29,8 @@
    "clean": true
   },
   "src/dualmap.mjs": {
-   "total": 29,
-   "killed": 29,
+   "total": 32,
+   "killed": 32,
    "ignored": 0,
    "clean": true
   },
@@ -89,8 +89,8 @@
    "clean": true
   },
   "src/organism.mjs": {
-   "total": 84,
-   "killed": 84,
+   "total": 85,
+   "killed": 85,
    "ignored": 0,
    "clean": true
   }

@@ -536,3 +536,22 @@ test('a verdict that is not SPOKE carries no confidence, and no corpus seal is i
   odd2.corpus = { ...odd2.corpus, sha: undefined };
   assert.equal(ask(odd2, ANSWERABLE).corpus, '');
 });
+
+test('a refusal is not recorded as a harm the organism committed', () => {
+  const body = grow(CORPUS);
+  // a question whose subject is nowhere in these files: held, because it can be neither confirmed nor ruled out
+  const absent = ask(body, ABSENT);
+  assert.equal(absent.verdict, VERDICT.NULL);
+  assert.notEqual(absent.conscience.at, 'harm', 'a question the files cannot answer was recorded as a harm');
+  assert.equal(absent._ruling.neg.comp.harm.v, 0, 'harm was scored against an answer that was never formed');
+  assert.equal(absent._ruling.neg.comp.wrongState.v, 0);
+  // a question whose words ARE in the files but which no organ could ground: nothing went wrong, and nothing is alleged
+  const thin = ask(body, 'the and of a in to it is');
+  assert.equal(thin.verdict, VERDICT.NULL);
+  assert.notEqual(thin.conscience.at, 'harm');
+  // and a real answer is still judged in full
+  const spoke = ask(grow(CORPUS), ANSWERABLE);
+  assert.equal(spoke.verdict, VERDICT.SPOKE);
+  assert.ok(spoke._ruling.neg.comp.harm.v >= 0);
+  assert.equal(spoke._ruling.neg.comp.persistence.v > 0, true, 'a sealed answer IS carried onward and must be weighed for it');
+});

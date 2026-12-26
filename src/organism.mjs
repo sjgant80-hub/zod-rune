@@ -152,6 +152,7 @@ export function ask(body, question, opts) {
   const groundText = spoke === null ? '' : (typeof body.ground === 'function' ? body.ground(spoke.doc) : null);
   const chosen = chosenReading(sur, spoke === null ? -1 : at);
   const ruling = judge({
+    answered: spoke !== null,
     coverage: chosen.coverage, h: chosen.h, margin: chosen.margin, z: chosen.z,
     slicePresence: presence(body, q),
     willSeal: true,

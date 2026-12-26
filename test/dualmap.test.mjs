@@ -187,3 +187,34 @@ test('among severe components the one we are SURE of is named, whatever their si
   assert.equal(r.ruling, RULING.BLOCK);
   assert.equal(r.at, 'unknown', 'an earlier unsupported component kept the floor from a later supported one');
 });
+
+test('the conscience does not claim harm about an answer that was never formed', () => {
+  // THE COMPONENTS THAT ARE CLAIMS ABOUT AN ANSWER go silent when there is no answer. Scoring them as if there were one
+  // asserts a failure that did not happen, which is the same dishonesty as hiding one that did.
+  const none = { answered: false, coverage: 0, h: 1, margin: 0, slicePresence: 1, z: 0, willSeal: true, willExport: true, groundReadable: true };
+  const n = negative(none);
+  assert.equal(n.comp.harm.v, 0, 'harm was claimed about an answer that was never formed');
+  assert.equal(n.comp.wrongState.v, 0, 'a stable wrong state was claimed with no answer to be wrong');
+  assert.equal(n.comp.persistence.v, 0, 'a refusal carries nothing onward to be wrong about');
+  assert.equal(n.comp.irreversible.v, 0, 'exporting a refusal commits nobody to anything');
+  assert.equal(judge(none).ruling, RULING.PASS, 'a refusal on a subject the corpus holds is not a finding against anybody');
+  // the components that measure ABSENCE still apply, and still decide
+  const absent = judge({ ...none, slicePresence: 0 });
+  assert.equal(absent.neg.comp.assumption.v, 1);
+  assert.equal(absent.ruling, RULING.PENDING, 'a subject absent from the corpus must be held, not passed and not condemned');
+  assert.equal(absent.at, 'assumption');
+  const unreadable = judge({ ...none, groundReadable: false });
+  assert.equal(unreadable.neg.comp.unknown.v, 1);
+  assert.equal(unreadable.ruling, RULING.PENDING);
+  // and an answer that WAS formed is judged in full, on every component
+  const formed = { ...none, answered: true, coverage: 0.1, h: 0.1, margin: 0.9 };
+  assert.ok(negative(formed).comp.harm.v > SEVERE, 'a real answer that misquotes must be judged on harm');
+  assert.ok(negative(formed).comp.wrongState.v > 0);
+  assert.ok(negative(formed).comp.persistence.v > 0);
+  assert.ok(negative(formed).comp.irreversible.v >= SEVERE);
+  assert.equal(judge(formed).ruling, RULING.BLOCK);
+  assert.equal(judge(formed).at, 'harm');
+  // `answered` defaults to true: a context that does not say is judged as if it had answered, which is the safe way round
+  assert.equal(negative({ coverage: 0, slicePresence: 1 }).comp.harm.v, 1);
+  assert.equal(negative({ answered: 'no', coverage: 0, slicePresence: 1 }).comp.harm.v, 1, 'only a real false silences those components');
+});
