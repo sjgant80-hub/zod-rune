@@ -49,9 +49,10 @@ for (let a = 0; a < N; a++) { const r = up.hi[a].reply; pids.push(r.pid); consol
 console.log(`  centre (1/2,1/2,1/2)${' '.repeat(29)} pid ${String(up.c.reply.pid).padStart(7)} · port ${CENTRE_PORT} · corpus ${up.c.reply.corpus.slice(0, 12)} · ${up.c.reply.docs} docs`);
 console.log(`  distinct pids: ${new Set([...pids, up.c.reply.pid]).size} of 9 · this process: ${process.pid}`);
 
+// two questions these documents really answer, and one built from words that appear in none of them
 const questions = [
-  'what did the keeper of the house say about the letter',
-  'the ship came into the harbour at dawn',
+  'exeter extraordinary flap indian joining leather',
+  'additional altered clause expressed heightening insertion',
   'zarf quillon vimineous psithurism nyctinasty',
 ];
 const receipts = [];
