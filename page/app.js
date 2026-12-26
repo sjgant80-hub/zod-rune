@@ -188,6 +188,7 @@ function buildCube(docs) {
   const home = Array.from({ length: 8 }, (_, a) => new Set(CORPUS.docs.filter((d) => d.slice === a).map((d) => d.id)));
   const organs = Array.from({ length: 8 }, (_, a) => ORGAN.indexOrgan(CORPUS.docs, ADDR.bitsOf(a), home[a]));
   const map = new Map(CORPUS.docs.map((d) => [d.id, d.text]));
+  NULLS.reader();   // the zero divisor, its annihilator and the exact projector: worked out once, never per question
   BODY = { organs, watcher: FIELD.freshWatcher(), corpus: CORPUS, ground: (id) => (map.has(id) ? map.get(id) : null), sealed: [] };
   $('cubeTable').innerHTML = organs.map((ix, a) => {
     const ax = ADDR.axesOf(a);
@@ -251,6 +252,7 @@ function askLive() {
   const hay = CORPUS.docs.map((d) => d.text).join('\n').toLowerCase();
   for (const w of qs) if (hay.includes(w)) hit++;
   const ruling = DUALMAP.judge({
+    answered: spoke !== null,
     coverage: spoke === null ? 0 : sur.v[at].coverage, h: spoke === null ? 1 : sur.v[at].h, margin: spoke === null ? 0 : sur.v[at].margin,
     slicePresence: qs.size ? hit / qs.size : 0, z: spoke === null ? 0 : sur.z[at], willSeal: true, willExport: false,
     groundReadable: spoke === null ? true : typeof groundText === 'string',
@@ -268,11 +270,11 @@ function askLive() {
     confidence: verdict === 'spoke' ? sur.v[at].coverage : 0,
   });
   const rc = w.ok ? w.receipt : null;
-  const says = verdict === 'spoke' ? `“${spoke.quote}”` : verdict === 'pending' ? `PENDING: ${ruling.resolve}` : verdict === 'pride' ? `The seal could not be returned to ground: ${ground.why}. This answer is withheld.` : ab.why === 'seam' ? `${ORGAN.REFUSAL} (the reader cannot see this field: a real null)` : ORGAN.REFUSAL;
+  const says = verdict === 'spoke' ? spoke.quote : verdict === 'pending' ? `PENDING: ${ruling.resolve}` : verdict === 'pride' ? `The seal could not be returned to ground: ${ground.why}. This answer is withheld.` : ab.why === 'seam' ? `${RECALL.REFUSAL} (the reader cannot see this field: a real null)` : RECALL.REFUSAL;
   const able = outs.filter((o) => !o.refused).length;
   $('answer').hidden = false;
   $('answer').innerHTML = `<div class="glass" style="text-align:left;margin-top:1rem">
-    <p style="font-size:1.1rem;line-height:1.6">${esc(says)}</p>
+    <p style="font-size:1.1rem;line-height:1.6">${verdict === 'spoke' ? '&ldquo;' + esc(says) + '&rdquo;' : esc(says)}</p>
     ${verdict === 'spoke' ? `<p class="muted">— <b>${esc(spoke.source)}</b>, character ${n2(spoke.at)}</p>` : ''}
     <div class="stack">
       <div class="srow"><div class="sid">verdict</div><div class="sbody"><b>${esc(verdict)}</b><div class="sbar">${able} of 8 organs could answer${at >= 0 ? ` · the ninth seat chose <b>${esc(ADDR.label(at))}</b>` : ' · no organ should speak'} · it ${sel.mode === 'act' ? 'intervened' : 'stayed transparent'}</div></div></div>
