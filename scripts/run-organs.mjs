@@ -12,6 +12,7 @@ import { signature, windowOf, ordinaryWindows, admit, credentialCannotSave, ACTS
 import { dream, wakeNight, commitNight, inertCheck } from '../src/sleep.mjs';
 import { check, rederive } from '../src/receipt.mjs';
 import { returnToGround, prideCheck } from '../src/field.mjs';
+import { fitToJudge, unfold } from '../src/fold.mjs';
 import * as cd from '../vendor/fifth-number/cd.mjs';
 import { windows, operatorWindow, scriptedWindow, randomWindow, rng } from '../vendor/sentinel/behavior.mjs';
 import { loadDict, dictionaryLoaded } from '../src/coding.mjs';
@@ -133,6 +134,23 @@ console.log(`  a quote that is NOT in the source: circuit ${openCircuit.closed ?
 const proud = prideCheck({ grounded: 2, open: 20 });
 console.log(`  a watcher that sealed 22 verdicts and closed only 2 circuits: pride failure detected ${proud.pride} (closed share ${(100 * proud.closedShare).toFixed(0)}%)`);
 out.receipt = { wellFormed: c1.ok, rederives: red.ok, tamperRefused: !check(tampered).ok, openCircuitDetected: !openCircuit.closed, prideDetected: proud.pride, sha: r1.record ? r1.record.sha256 : null, verdict: r1.verdict, says: String(r1.says).slice(0, 200) };
+
+// ─────────── THE WATCHER'S OWN DEPTH ───────────
+console.log('\n═══ THE FOLD — does the watcher still judge from the ground? ═══');
+{
+  const live = fitToJudge(body.watcher);
+  console.log(`  the live watcher after ${body.watcher.seen} readings: depth ${live.depth}, signal ${live.signalFraction}, fit to judge ${live.fit}`);
+  console.log(`  its baselines are about the ORGANS, not the documents: they fold no ground, so it is still unfolded`);
+  const folded = { ...body.watcher, index: { corpus: 'folded into the watcher' } };
+  const caught = fitToJudge(folded);
+  console.log(`  the same watcher carrying an index of the corpus: depth ${caught.depth}, signal ${caught.signalFraction}, fit ${caught.fit}`);
+  console.log(`     → ${caught.why}`);
+  const back = fitToJudge(unfold(folded));
+  console.log(`  returning it to ground: depth ${back.depth}, signal ${back.signalFraction}, fit ${back.fit} — .618 as an operation`);
+  out.fold = { liveDepth: live.depth, liveFit: live.fit, liveSignal: live.signalFraction,
+    foldedCaught: caught.fit === false && caught.depth > 0, foldedWhy: caught.why,
+    unfoldRestores: back.fit === true && back.depth === 0 };
+}
 
 writeFileSync(join(here, 'data/ORGANS.json'), JSON.stringify(out, null, 2), 'utf8');
 console.log('\nwritten: data/ORGANS.json');

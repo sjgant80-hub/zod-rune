@@ -27,7 +27,7 @@ node bin/zod.mjs node 3 --corpus ./my-documents --hosts "3=192.168.0.9" --self 1
 
 One sealed test: sixty public-domain books fetched for it, 12,056 passages, 240 questions, with the corpus, the task, the
 three arms, the success criterion and a pre-registered prediction all fixed before the first run
-(`data/SEALED-TEST.json`). Fifteen of eighteen bars met, three missed. The misses are on the page, in red, with the cause of
+(`data/SEALED-TEST.json`). Nineteen of twenty-two bars met, three missed. The misses are on the page, in red, with the cause of
 each named — a red that names its own fault line is the output of a round.
 
 | | result |
@@ -39,6 +39,8 @@ each named — a red that names its own fault line is the output of a round.
 | a real null on the unanswerable | 80 of 80 |
 | the ninth seat's field read | 0.048 ms against an organ's 0.272 ms — **17.4% of one organ, where the seal asked for under 5%. A RED.** |
 | the organs disagreed about the passage | **7 of 160 questions. A RED, and the cause of the first one.** |
+| the instrument at the ground | product reads 1.000000 — the fold ladder is measurable |
+| the watcher's own depth | 0, signal 1.000, fit to judge; one carrying an index is caught |
 
 **Why the tie.** Two or more organs could answer on 93 of 160 questions, and on 86 of those they already agreed about which
 passage answers. The organs disagreed on 7. On every other question the selector and the vote were reading the same unanimous
@@ -46,6 +48,35 @@ cube and could not possibly differ, so the tie is arithmetic rather than a findi
 has exactly one passage in 12,056 that holds them: the task admits almost no ambiguity, so the organs differ in how surely
 they find that passage, rarely in which passage they find. **The named cause for the next round: the task must admit real
 ambiguity, or the organs must be differentiated so that they pick different passages rather than only differ in confidence.**
+
+## Why the ninth seat can judge at all — and what the fold prediction did
+
+Not because it is cleverer than the organs. **Because it is less folded.** Every fold between your documents and what a
+reader holds buys density and spends signal. The eight hold indexes — dense, cheap, lossy. The ninth holds the documents, so
+it still holds signal the organs have spent, and `returnToGround` is it going back to **depth zero**, the only depth at
+which the ground can be checked.
+
+| depth | what is held | by | density | signal | product |
+|---|---|---|---|---|---|
+| 0 | the bytes on disk | the ninth seat | 1.00× | 1.000 | **1.000000** |
+| 1 | a verbatim passage | an organ's passages | 1.00× | 1.000 | 1.000 |
+| 2 | the token multiset | an organ's index | 1.54× | 0.241 | 0.371 |
+| 3 | five scalars | all the ninth seat is shown | 27.12× | 0.017 | 0.448 |
+
+Density is counted; signal is found by attempting the reconstruction and counting what comes back. They are measured by
+different means on purpose: a density defined as one over a signal would make their product 1 by arithmetic and prove nothing.
+
+**Five predictions were sealed in `data/PREREG-FOLD.json` before a single number was measured, and nothing in `src/`
+reads that file. One held.** The instrument check held exactly — depth zero reads 1.000000. The product invariant failed,
+drifting −0.5521 across the ladder. The density-ratio prediction failed as written, though the one step where the ground is
+really folded measured 1.540, inside the declared window of 1.618 ± 0.25 — reported precisely and **not banked as a
+confirmation**. The signal-ratio prediction failed. And the discreteness test **does not discriminate**: it compares
+different passages at one depth, which is continuous under any model, so its failure is not evidence against discrete folds
+and is not reported as any. That last one is a fault in the prediction, not a result, and it is written down as such.
+
+**An abstain rule derived from depth was measured and then refused the floor.** Run against zod's own sealed data it would
+have discarded 68 correct answers to prevent 6 incorrect ones. Depth reports; grounding decides. Every verdict records the
+depth it was read at, the signal available and the signal required, so a refusal can be audited — and so can an answer.
 
 ## What held
 
@@ -67,7 +98,8 @@ ambiguity, or the organs must be differentiated so that they pick different pass
 - **Dreams are inert.** The night cross-connects passages across organs with the threshold dropped; wake-review holds every
   one that is wrong in a way it checks for. The asking path has no quarantine parameter, so a dream cannot reach an answer.
 - **The circuit returns to ground.** Every verdict the live cube sealed was re-found verbatim in its source document on disk.
-  A watcher that stops doing that is detected as the pride failure.
+  A watcher that stops doing that is detected as the pride failure — and now measurably: a watcher carrying an index of your
+  documents, a cache of its own answers, or documents it derived itself is reported unfit to judge, with the reason named.
 
 ## Run it yourself
 
@@ -75,6 +107,8 @@ ambiguity, or the organs must be differentiated so that they pick different pass
 node scripts/seal-test.mjs      # re-seal the test (the corpus ids are in data/SEALED-TEST.json)
 node scripts/run-sealed.mjs     # the headline comparison
 node scripts/measure-cost.mjs   # the ninth seat's cost, warm and on its own
+node scripts/seal-fold.mjs      # seal the fold predictions (refuses to overwrite one that exists)
+node scripts/measure-fold.mjs   # the fold ladder, and the predictions reported against it
 node scripts/run-organs.mjs     # the null, the conscience, immunity, sleep, the receipt
 node scripts/run-wire.mjs --routed   # nine real processes, and a packet that hops
 node scripts/build-run.mjs      # rule on all eighteen bars

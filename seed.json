@@ -190,6 +190,14 @@
             "tamperRefused": true,
             "openCircuitDetected": true,
             "prideDetected": true
+          },
+          "fold": {
+            "liveDepth": 0,
+            "liveFit": true,
+            "liveSignal": 1,
+            "foldedCaught": true,
+            "foldedWhy": "the watcher is carrying an index of the corpus: it is at depth 1, not at the ground",
+            "unfoldRestores": true
           }
         },
         "cost": {
@@ -201,6 +209,89 @@
           "arithmetic": {
             "total": 378
           }
+        },
+        "fold": {
+          "rows": [
+            {
+              "n": 0,
+              "name": "document",
+              "density": 1,
+              "signal": 1,
+              "product": 1
+            },
+            {
+              "n": 1,
+              "name": "passage",
+              "density": 1,
+              "signal": 1,
+              "product": 1
+            },
+            {
+              "n": 2,
+              "name": "posting",
+              "density": 1.54,
+              "signal": 0.241,
+              "product": 0.371
+            },
+            {
+              "n": 3,
+              "name": "field",
+              "density": 27.1,
+              "signal": 0.017,
+              "product": 0.448
+            }
+          ],
+          "ratios": {
+            "density": [
+              1,
+              1.54,
+              17.6
+            ],
+            "signal": [
+              1,
+              0.241,
+              0.069
+            ],
+            "product": [
+              1,
+              0.371,
+              1.206
+            ]
+          },
+          "realFoldDensityRatio": 1.54,
+          "verdicts": [
+            {
+              "id": "F1",
+              "says": "At depth zero the product reads exactly 1.",
+              "held": true,
+              "detail": "the product at depth 0 is 1.000000"
+            },
+            {
+              "id": "F2",
+              "says": "The product reads 1 at every depth.",
+              "held": false,
+              "detail": "products by depth: 1.0000, 1.0000, 0.3713, 0.4479 — OUTSIDE 1 ± 0.15"
+            },
+            {
+              "id": "F3",
+              "says": "Consecutive densities stand in one fixed ratio.",
+              "held": false,
+              "detail": "measured: 1.000, 1.540, 17.612 — target 1.618 ± 0.25"
+            },
+            {
+              "id": "F4",
+              "says": "Consecutive signals stand in its reciprocal.",
+              "held": false,
+              "detail": "measured: 1.000, 0.241, 0.069 — target 0.618 ± 0.1"
+            },
+            {
+              "id": "F5",
+              "says": "Achievable densities come out spaced.",
+              "held": false,
+              "discriminating": false,
+              "detail": "0 of 299 gaps at the step; this prediction does not discriminate"
+            }
+          ]
         }
       },
       "bad": {
@@ -377,6 +468,14 @@
             "tamperRefused": true,
             "openCircuitDetected": false,
             "prideDetected": true
+          },
+          "fold": {
+            "liveDepth": 0,
+            "liveFit": true,
+            "liveSignal": 1,
+            "foldedCaught": true,
+            "foldedWhy": "the watcher is carrying an index of the corpus: it is at depth 1, not at the ground",
+            "unfoldRestores": true
           }
         },
         "cost": {
@@ -388,6 +487,89 @@
           "arithmetic": {
             "total": 378
           }
+        },
+        "fold": {
+          "rows": [
+            {
+              "n": 0,
+              "name": "document",
+              "density": 1,
+              "signal": 1,
+              "product": 1
+            },
+            {
+              "n": 1,
+              "name": "passage",
+              "density": 1,
+              "signal": 1,
+              "product": 1
+            },
+            {
+              "n": 2,
+              "name": "posting",
+              "density": 1.54,
+              "signal": 0.241,
+              "product": 0.371
+            },
+            {
+              "n": 3,
+              "name": "field",
+              "density": 27.1,
+              "signal": 0.017,
+              "product": 0.448
+            }
+          ],
+          "ratios": {
+            "density": [
+              1,
+              1.54,
+              17.6
+            ],
+            "signal": [
+              1,
+              0.241,
+              0.069
+            ],
+            "product": [
+              1,
+              0.371,
+              1.206
+            ]
+          },
+          "realFoldDensityRatio": 1.54,
+          "verdicts": [
+            {
+              "id": "F1",
+              "says": "At depth zero the product reads exactly 1.",
+              "held": true,
+              "detail": "the product at depth 0 is 1.000000"
+            },
+            {
+              "id": "F2",
+              "says": "The product reads 1 at every depth.",
+              "held": false,
+              "detail": "products by depth: 1.0000, 1.0000, 0.3713, 0.4479 — OUTSIDE 1 ± 0.15"
+            },
+            {
+              "id": "F3",
+              "says": "Consecutive densities stand in one fixed ratio.",
+              "held": false,
+              "detail": "measured: 1.000, 1.540, 17.612 — target 1.618 ± 0.25"
+            },
+            {
+              "id": "F4",
+              "says": "Consecutive signals stand in its reciprocal.",
+              "held": false,
+              "detail": "measured: 1.000, 0.241, 0.069 — target 0.618 ± 0.1"
+            },
+            {
+              "id": "F5",
+              "says": "Achievable densities come out spaced.",
+              "held": false,
+              "discriminating": false,
+              "detail": "0 of 299 gaps at the step; this prediction does not discriminate"
+            }
+          ]
         }
       }
     }
@@ -568,6 +750,14 @@
           "tamperRefused": true,
           "openCircuitDetected": true,
           "prideDetected": true
+        },
+        "fold": {
+          "liveDepth": 0,
+          "liveFit": true,
+          "liveSignal": 1,
+          "foldedCaught": true,
+          "foldedWhy": "the watcher is carrying an index of the corpus: it is at depth 1, not at the ground",
+          "unfoldRestores": true
         }
       },
       "cost": {
@@ -579,6 +769,89 @@
         "arithmetic": {
           "total": 378
         }
+      },
+      "fold": {
+        "rows": [
+          {
+            "n": 0,
+            "name": "document",
+            "density": 1,
+            "signal": 1,
+            "product": 1
+          },
+          {
+            "n": 1,
+            "name": "passage",
+            "density": 1,
+            "signal": 1,
+            "product": 1
+          },
+          {
+            "n": 2,
+            "name": "posting",
+            "density": 1.54,
+            "signal": 0.241,
+            "product": 0.371
+          },
+          {
+            "n": 3,
+            "name": "field",
+            "density": 27.1,
+            "signal": 0.017,
+            "product": 0.448
+          }
+        ],
+        "ratios": {
+          "density": [
+            1,
+            1.54,
+            17.6
+          ],
+          "signal": [
+            1,
+            0.241,
+            0.069
+          ],
+          "product": [
+            1,
+            0.371,
+            1.206
+          ]
+        },
+        "realFoldDensityRatio": 1.54,
+        "verdicts": [
+          {
+            "id": "F1",
+            "says": "At depth zero the product reads exactly 1.",
+            "held": true,
+            "detail": "the product at depth 0 is 1.000000"
+          },
+          {
+            "id": "F2",
+            "says": "The product reads 1 at every depth.",
+            "held": false,
+            "detail": "products by depth: 1.0000, 1.0000, 0.3713, 0.4479 — OUTSIDE 1 ± 0.15"
+          },
+          {
+            "id": "F3",
+            "says": "Consecutive densities stand in one fixed ratio.",
+            "held": false,
+            "detail": "measured: 1.000, 1.540, 17.612 — target 1.618 ± 0.25"
+          },
+          {
+            "id": "F4",
+            "says": "Consecutive signals stand in its reciprocal.",
+            "held": false,
+            "detail": "measured: 1.000, 0.241, 0.069 — target 0.618 ± 0.1"
+          },
+          {
+            "id": "F5",
+            "says": "Achievable densities come out spaced.",
+            "held": false,
+            "discriminating": false,
+            "detail": "0 of 299 gaps at the step; this prediction does not discriminate"
+          }
+        ]
       }
     },
     "outOfLane": {

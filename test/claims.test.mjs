@@ -2,7 +2,7 @@
 // each bar's verdict turns on the thing it says it turns on.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { CLAIMS, RECORDS, eightCounts, scopeSplit, isThing, answered, measured, whole, verdicts, receipts } from '../src/claims.mjs';
+import { CLAIMS, RECORDS, eightCounts, scopeSplit, rises, falls, reported, isThing, answered, measured, whole, verdicts, receipts } from '../src/claims.mjs';
 
 const ok = () => ({
   sealed: {
@@ -19,6 +19,7 @@ const ok = () => ({
     centreStats: { watcher: { grounded: 3, open: 0 } },
   },
   organs: {
+    fold: { liveDepth: 0, liveFit: true, liveSignal: 1, foldedCaught: true, foldedWhy: 'carrying an index of the corpus', unfoldRestores: true },
     nativeNull: { blind: Array.from({ length: 4 }, () => ({ nonZero: true, annihilates: true, seam: { nul: true }, gated: { nul: true } })) },
     conscience: { perfectPositiveBlocked: { ruling: 'block', at: 'irreversible', severity: 0.7, support: 1, positive: 1 }, pendingCase: { ruling: 'pending', at: 'unknown', resolve: 'a readable source document' }, positiveCanCompensate: false },
     immune: { heldOrdinaryAdmittedPct: 100, scriptedStoppedPct: 100, randomStoppedPct: 100, credentialCannotSave: { same: true, verdictNoCred: 'ISOLATE', verdictPerfectCred: 'ISOLATE' } },
@@ -26,11 +27,25 @@ const ok = () => ({
     receipt: { wellFormed: true, rederives: true, tamperRefused: true, openCircuitDetected: true, prideDetected: true },
   },
   cost: { shareOfMedianPct: 2.1, shareOfCheapestPct: 2.4, shareOfAllEightPct: 0.3, medianOrganMs: 0.37, plusOneMs: 0.0078, arithmetic: { total: 378 } },
+  fold: {
+    rows: [
+      { n: 0, name: 'document', density: 1, signal: 1, product: 1 },
+      { n: 1, name: 'passage', density: 1, signal: 1, product: 1 },
+      { n: 2, name: 'posting', density: 1.54, signal: 0.241, product: 0.371 },
+      { n: 3, name: 'field', density: 27.1, signal: 0.017, product: 0.448 },
+    ],
+    ratios: { density: [1, 1.54, 17.6], signal: [1, 0.241, 0.069], product: [1, 0.371, 1.206] },
+    realFoldDensityRatio: 1.54,
+    verdicts: [
+      { id: 'F1', says: 'At depth zero the product reads exactly 1.', held: true, detail: 'the product at depth 0 is 1.000000' },
+      { id: 'F2', says: 'The product reads 1 at every depth.', held: false, detail: 'products by depth: 1.0000, 1.0000, 0.3713, 0.4479 — outside 1 ± 0.15' },
+    ],
+  },
 });
 
-test('there are eighteen bars, each with an id, a name, a bar in words and a test', () => {
-  assert.equal(CLAIMS.length, 18);
-  assert.deepEqual(CLAIMS.map((c) => c.id), Array.from({ length: 18 }, (_, i) => `C${i + 1}`));
+test('there are twenty-two bars, each with an id, a name, a bar in words and a test', () => {
+  assert.equal(CLAIMS.length, 22);
+  assert.deepEqual(CLAIMS.map((c) => c.id), Array.from({ length: 22 }, (_, i) => `C${i + 1}`));
   for (const c of CLAIMS) {
     assert.ok(c.name.length > 5);
     assert.ok(c.bar.length > 20, `${c.id} has no bar in words`);
@@ -41,7 +56,7 @@ test('there are eighteen bars, each with an id, a name, a bar in words and a tes
 test('with no run every claim is PENDING: never passed, never failed, by default', () => {
   for (const run of [null, undefined, {}, 'x', 0, [], { sealed: null }, { organs: {} }]) {
     const v = verdicts(run);
-    assert.equal(v.length, 18);
+    assert.equal(v.length, 22);
     assert.ok(v.every((x) => x.pass === null), `a run of ${JSON.stringify(run)} produced a verdict`);
     assert.deepEqual(receipts(run), []);
   }
@@ -426,4 +441,124 @@ test('isThing is the one place "something with fields" is decided', () => {
   assert.equal(measured([]), false);
   assert.equal(measured('x'), false);
   assert.equal(measured(7), false);
+});
+
+test('the four fold bars each turn on what they say they turn on', () => {
+  const at = (id, r) => verdicts(r).find((x) => x.id === id).pass;
+  // C19: the instrument check at the ground, to a thousandth
+  let r = ok(); r.fold.rows[0].product = 1.0005;
+  assert.equal(at('C19', r), true, 'inside a thousandth must pass');
+  r.fold.rows[0].product = 1.002;
+  assert.equal(at('C19', r), false, 'outside a thousandth must fail: a wrong instrument invalidates everything after it');
+  r = ok(); r.fold.rows = r.fold.rows.filter((x) => x.n !== 0);
+  assert.equal(at('C19', r), null, 'with no ground row measured, the bar is pending, not failed');
+  // C20: density must RISE and signal must FALL — both, and each on its own
+  r = ok(); r.fold.rows[3].density = 0.5;
+  assert.equal(at('C20', r), false, 'a density that falls with depth must fail');
+  assert.match(verdicts(r).find((x) => x.id === 'C20').result, /DOES NOT rise/);
+  r = ok(); r.fold.rows[3].signal = 0.9;
+  assert.equal(at('C20', r), false, 'a signal that rises with depth must fail');
+  assert.match(verdicts(r).find((x) => x.id === 'C20').result, /DOES NOT fall/);
+  r = ok(); r.fold.rows = r.fold.rows.slice(0, 2);
+  assert.equal(at('C20', r), null, 'two depths are too few to show a direction');
+  // C21: every prediction reported WITH its numbers — a bare verdict is not a report
+  r = ok(); r.fold.verdicts = [{ id: 'F1', says: 'x', held: true, detail: '' }];
+  assert.equal(at('C21', r), false, 'a prediction reported without its numbers must fail');
+  r = ok(); r.fold.verdicts = [];
+  assert.equal(at('C21', r), null, 'no prediction reported at all is pending');
+  r = ok(); r.fold.verdicts = r.fold.verdicts.map((v) => ({ ...v, held: false }));
+  assert.equal(at('C21', r), true, 'the bar is that they are REPORTED, not that they held');
+  assert.match(verdicts(r).find((x) => x.id === 'C21').result, /0 of 2 held/);
+  // C22: each of the four things it asks, on its own
+  for (const k of ['liveFit', 'foldedCaught', 'unfoldRestores']) {
+    r = ok(); r.organs.fold[k] = false;
+    assert.equal(at('C22', r), false, `C22 passed with ${k} false`);
+  }
+  r = ok(); r.organs.fold.liveDepth = 1;
+  assert.equal(at('C22', r), false, 'a watcher that is not at the ground must fail C22');
+  r = ok(); delete r.organs.fold;
+  assert.equal(at('C22', r), null);
+});
+
+test('rises and falls need a real series, and a hole in one is not a direction', () => {
+  assert.equal(rises([1, 2, 3]), true);
+  assert.equal(rises([1, 1, 1]), true, 'a flat series never falls');
+  assert.equal(rises([1, 2, 1]), false);
+  assert.equal(rises([3, 2, 1]), false);
+  assert.equal(falls([3, 2, 1]), true);
+  assert.equal(falls([1, 1, 1]), true);
+  assert.equal(falls([1, 2, 1]), false);
+  assert.equal(falls([1, 2, 3]), false);
+  // a single value shows no direction, and neither does none
+  assert.equal(rises([1]), false, 'one measurement is not a direction');
+  assert.equal(falls([1]), false);
+  assert.equal(rises([]), false);
+  assert.equal(falls(null), false);
+  assert.equal(rises('123'), false);
+  // A HOLE IN THE SERIES IS NOT A DIRECTION. A missing measurement reading as "it rose" is how an unmeasured claim passes.
+  for (const bad of [NaN, Infinity, 'x', null, undefined]) {
+    assert.equal(rises([1, bad, 3]), false, `a series with ${String(bad)} in it was read as rising`);
+    assert.equal(falls([3, bad, 1]), false, `a series with ${String(bad)} in it was read as falling`);
+    assert.equal(rises([bad, 2, 3]), false);
+    assert.equal(falls([3, 2, bad]), false);
+  }
+});
+
+test('a prediction is REPORTED only when it names itself, says what it said, and carries its numbers', () => {
+  const good = { id: 'F1', says: 'something', held: true, detail: 'the product at depth 0 is 1.000000' };
+  assert.equal(reported(good), true);
+  assert.equal(reported({ ...good, held: false }), true, 'a failed prediction is still a reported one');
+  assert.equal(reported({ ...good, detail: 'short' }), false, 'a verdict with no numbers behind it is a claim, not a report');
+  assert.equal(reported({ ...good, detail: '' }), false);
+  assert.equal(reported({ ...good, detail: 42 }), false);
+  assert.equal(reported({ ...good, id: '' }), false, 'a prediction that does not name itself cannot be checked');
+  assert.equal(reported({ ...good, id: 7 }), false);
+  assert.equal(reported({ ...good, held: 'yes' }), false, 'a verdict that is not a verdict is not a report');
+  assert.equal(reported({ ...good, held: undefined }), false);
+  for (const bad of [null, undefined, 'x', 7, [], [good]]) assert.equal(reported(bad), false);
+});
+
+test('C21 names which predictions held and which did not, and gets the two lists the right way round', () => {
+  const res = (r) => verdicts(r).find((x) => x.id === 'C21').result;
+  const mk = (flags) => { const r = ok(); r.fold.verdicts = flags.map((held, i) => ({ id: `F${i + 1}`, says: 'something', held, detail: 'measured, with the numbers behind it' })); return r; };
+  // one held, one failed: each must appear in its own list and nowhere else
+  let out = res(mk([true, false]));
+  assert.match(out, /1 of 2 held \(F1\)/, `the held list is wrong: ${out}`);
+  assert.match(out, /failed: F2/, `the failed list is wrong: ${out}`);
+  assert.ok(!/held \(F2\)/.test(out), 'a failed prediction was listed as held');
+  // the other way round
+  out = res(mk([false, true]));
+  assert.match(out, /1 of 2 held \(F2\)/, out);
+  assert.match(out, /failed: F1/, out);
+  // all failed
+  out = res(mk([false, false]));
+  assert.match(out, /0 of 2 held \(none\)/, out);
+  assert.match(out, /failed: F1, F2/, out);
+  // all held
+  out = res(mk([true, true]));
+  assert.match(out, /2 of 2 held \(F1, F2\)/, out);
+  assert.match(out, /failed: none/, out);
+  // the real run's shape, whichever way it went
+  const real = verdicts(ok()).find((x) => x.id === 'C21');
+  assert.match(real.result, /\d+ of \d+ held/);
+  assert.match(real.result, /failed:/);
+});
+
+test('a detail is numbers, not a word: the length line is where it says it is', () => {
+  const base = { id: 'F1', says: 'x', held: true };
+  assert.equal(reported({ ...base, detail: 'x'.repeat(11) }), true, 'eleven characters is a detail');
+  assert.equal(reported({ ...base, detail: 'x'.repeat(10) }), false, 'ten is not: the line is "more than ten"');
+  assert.equal(reported({ ...base, detail: 'x'.repeat(9) }), false);
+});
+
+test('C20 judges three depths: three is enough to show a direction', () => {
+  const r = ok();
+  r.fold.rows = r.fold.rows.slice(0, 3);
+  assert.equal(r.fold.rows.length, 3);
+  const v = verdicts(r).find((x) => x.id === 'C20');
+  assert.notEqual(v.pass, null, 'three depths must be judged, not held pending');
+  assert.equal(v.pass, true, 'density 1.00 → 1.00 → 1.54 rises and signal 1.000 → 1.000 → 0.241 falls');
+  // two is not enough
+  const two = ok(); two.fold.rows = two.fold.rows.slice(0, 2);
+  assert.equal(verdicts(two).find((x) => x.id === 'C20').pass, null);
 });

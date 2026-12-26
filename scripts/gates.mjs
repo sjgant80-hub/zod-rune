@@ -11,6 +11,7 @@ export const GATED = [
   ['src/nulls.mjs', ['test/nulls.test.mjs']],
   ['src/dualmap.mjs', ['test/dualmap.test.mjs']],
   ['src/baseline.mjs', ['test/baseline.test.mjs']],
+  ['src/fold.mjs', ['test/fold.test.mjs']],
   ['src/seal.mjs', ['test/seal.test.mjs']],
   ['src/organ.mjs', ['test/organ.test.mjs']],
   ['src/receipt.mjs', ['test/receipt.test.mjs']],

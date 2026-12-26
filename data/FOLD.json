@@ -1,0 +1,96 @@
+{
+  "ran": "2026-12-26T09:02:37.179Z",
+  "corpus": "corpus",
+  "documents": 60,
+  "passagesInCorpus": 12056,
+  "passagesMeasured": 300,
+  "rows": [
+    {
+      "n": 0,
+      "name": "document",
+      "density": 1,
+      "signal": 1,
+      "product": 1
+    },
+    {
+      "n": 1,
+      "name": "passage",
+      "density": 1,
+      "signal": 1,
+      "product": 1
+    },
+    {
+      "n": 2,
+      "name": "posting",
+      "density": 1.5397582095202043,
+      "signal": 0.24112472630891563,
+      "product": 0.3712737768524652
+    },
+    {
+      "n": 3,
+      "name": "field",
+      "density": 27.117708333333333,
+      "signal": 0.016517497023009257,
+      "product": 0.44791666666666663
+    }
+  ],
+  "ratios": {
+    "density": [
+      1,
+      1.5397582095202043,
+      17.611666666666668
+    ],
+    "signal": [
+      1,
+      0.24112472630891563,
+      0.06850187981902758
+    ],
+    "product": [
+      1,
+      0.3712737768524652,
+      1.2064322734127741
+    ]
+  },
+  "realFoldDensityRatio": 1.5397582095202043,
+  "depth2Densities": {
+    "n": 300,
+    "min": 1.303191489361702,
+    "max": 2.0813953488372094,
+    "median": 1.5289169295478444
+  },
+  "verdicts": [
+    {
+      "id": "F1",
+      "says": "At depth zero the product of density and signal reads exactly 1.",
+      "held": true,
+      "detail": "the product at depth 0 is 1.000000 (density 1.0000 × signal 1.0000), target 1 ± 0.001"
+    },
+    {
+      "id": "F2",
+      "says": "The product of density and signal reads 1 at EVERY depth, not only at the ground.",
+      "held": false,
+      "detail": "products by depth: 1.0000, 1.0000, 0.3713, 0.4479 — OUTSIDE 1 ± 0.15; drift from depth 0 to 3 is -0.5521"
+    },
+    {
+      "id": "F3",
+      "says": "Consecutive densities stand in one fixed ratio, and that ratio is 1.618.",
+      "held": false,
+      "detail": "measured density ratios: 1.000, 1.540, 17.612 — target 1.618 ± 0.25",
+      "note": "the depth 0→1 step cannot show a fold ratio; the one real fold, depth 1→2, measured 1.540, inside the declared window"
+    },
+    {
+      "id": "F4",
+      "says": "Consecutive signal fractions stand in the reciprocal of that ratio, 0.618.",
+      "held": false,
+      "detail": "measured signal ratios: 1.000, 0.241, 0.069 — target 0.618 ± 0.1"
+    },
+    {
+      "id": "F5",
+      "says": "Achievable densities come out SPACED, at that same ratio, rather than along a continuum.",
+      "held": false,
+      "detail": "over 300 passages at depth 2, 0 of 299 consecutive gaps sit at 1.618 ± 0.3; the rest do not. The densities form a continuum, not a ladder of folds.",
+      "discriminating": false,
+      "note": "this prediction compares different passages at one depth, which is continuous under any model: its failure is not evidence against discrete folds"
+    }
+  ]
+}

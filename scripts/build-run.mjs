@@ -7,7 +7,7 @@ import { verdicts, receipts } from '../src/claims.mjs';
 
 const here = fileURLToPath(new URL('../', import.meta.url));
 const read = (p) => (existsSync(join(here, p)) ? JSON.parse(readFileSync(join(here, p), 'utf8')) : null);
-const run = { sealed: read('data/RESULT.json'), wire: read('data/WIRE-RUN.json'), organs: read('data/ORGANS.json'), cost: read('data/COST.json'), scaling: read('data/SCALING.json') };
+const run = { sealed: read('data/RESULT.json'), wire: read('data/WIRE-RUN.json'), organs: read('data/ORGANS.json'), cost: read('data/COST.json'), scaling: read('data/SCALING.json'), fold: read('data/FOLD.json'), prereg: read('data/PREREG-FOLD.json') };
 writeFileSync(join(here, 'data/run.json'), JSON.stringify(run), 'utf8');
 const v = verdicts(run);
 const pass = v.filter((x) => x.pass === true).length, fail = v.filter((x) => x.pass === false).length, pend = v.filter((x) => x.pass === null).length;

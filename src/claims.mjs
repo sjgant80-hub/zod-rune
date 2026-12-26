@@ -8,6 +8,8 @@
 //   verdicts(run)    → [{ id, name, bar, pass, result }]
 //   receipts(run)    → the page's receipts: [{ was, now, label }]
 // Pure and total: a run that is not whole answers PENDING on every claim and never throws.
+import { within } from './fold.mjs';
+
 const get = (o, k) => { try { return o == null ? undefined : o[k]; } catch { return undefined; } };
 const num = (x) => (typeof x === 'number' && Number.isFinite(x) ? x : NaN);
 const path = (o, ...ks) => ks.reduce((a, k) => get(a, k), o);
@@ -74,7 +76,36 @@ export const CLAIMS = [
 
   { id: 'C18', reads: ["sealed","disagreement"], name: 'The organs disagree often enough for a watcher to matter', bar: 'on at least a quarter of the answerable questions two or more organs can answer AND they do not already agree on the passage — below that there is nothing above them to select',
     test: (run) => { const d = path(run, 'sealed', 'disagreement'); const n = num(get(d, 'answerable')), dis = num(get(d, 'disagree')); return { pass: n > 0 && dis / n >= 0.25, result: `${dis} of ${n} answerable questions had two or more organs that disagreed about the passage (${pct((100 * dis) / n)})` }; } },
+
+  // ── the fold ladder: why the +1 can judge, and what the prediction about it did ──
+  { id: 'C19', reads: ["fold","rows"], name: 'The instrument reads true at the ground', bar: 'at depth zero — the document standing for itself and recovering itself whole — the product of density and signal reads 1.000 within a thousandth; anything else means the instrument is wrong before any other number is worth reading',
+    test: (run) => { const r = (path(run, 'fold', 'rows') || []).find((x) => x && x.n === 0); if (!r) return { pass: null, result: 'no depth-0 row' }; return { pass: within(num(r.product), 1, 0.001), result: `the product at the ground is ${num(r.product).toFixed(6)} (density ${num(r.density).toFixed(4)} × signal ${num(r.signal).toFixed(4)})` }; } },
+
+  { id: 'C20', reads: ["fold","rows"], name: 'A reader at depth n holds more and hears less', bar: 'density rises and signal falls monotonically as depth rises — the direction of the fold claim, measured independently by counting and by reconstruction',
+    test: (run) => { const rs = (path(run, 'fold', 'rows') || []).slice().sort((a, b) => a.n - b.n); if (rs.length < 3) return { pass: null, result: 'fewer than three depths measured' };
+      const up = rises(rs.map((r) => num(r.density))), down = falls(rs.map((r) => num(r.signal)));
+      return { pass: up && down, result: `density ${rs.map((r) => num(r.density).toFixed(2)).join(' → ')}${up ? ' rises' : ' DOES NOT rise'}; signal ${rs.map((r) => num(r.signal).toFixed(3)).join(' → ')}${down ? ' falls' : ' DOES NOT fall'}` }; } },
+
+  { id: 'C21', reads: ["fold","verdicts"], name: 'The pre-registered fold prediction is reported whichever way it went', bar: 'every prediction sealed in data/PREREG-FOLD.json before the measurement is reported with its numbers, and the count that held is stated plainly — a prediction that is quietly dropped is the failure this bar exists to prevent',
+    test: (run) => { const v = path(run, 'fold', 'verdicts'); if (!Array.isArray(v) || v.length === 0) return { pass: null, result: 'no prediction was reported' };
+      const held = v.filter((x) => isThing(x) && x.held === true).map((x) => x.id), failed = v.filter((x) => !(isThing(x) && x.held === true)).map((x) => x.id);
+      return { pass: v.every(reported), result: `${held.length} of ${v.length} held (${held.join(', ') || 'none'}); failed: ${failed.join(', ') || 'none'} — each with its numbers` }; } },
+
+  { id: 'C22', reads: ["organs","fold"], name: 'The watcher judges from the ground, and is caught when it stops', bar: 'the ninth seat reads at depth zero and carries no folded corpus of its own, and a watcher that starts carrying one is reported unfit to judge with the reason named',
+    test: (run) => { const f = path(run, 'organs', 'fold'); if (!f) return { pass: null, result: 'no fold record' };
+      return { pass: get(f, 'liveDepth') === 0 && get(f, 'liveFit') === true && get(f, 'foldedCaught') === true && get(f, 'unfoldRestores') === true,
+        result: `the live watcher sits at depth ${get(f, 'liveDepth')} and is fit: ${get(f, 'liveFit')}; a watcher carrying an index is caught: ${get(f, 'foldedCaught')}; returning to ground restores it: ${get(f, 'unfoldRestores')}` }; } },
 ];
+
+/** rises(xs) → whether a measured series never falls. Every value must be a measurement: a series with a hole in it does
+ *  not rise, because nobody knows whether it did. */
+export const rises = (xs) => Array.isArray(xs) && xs.length > 1 && xs.every((x, i) => Number.isFinite(x) && (i === 0 || x >= xs[i - 1]));
+/** falls(xs) → whether a measured series never rises, on the same terms */
+export const falls = (xs) => Array.isArray(xs) && xs.length > 1 && xs.every((x, i) => Number.isFinite(x) && (i === 0 || x <= xs[i - 1]));
+/** reported(v) → whether a prediction's verdict was really REPORTED: it names itself, says what it said, and carries the
+ *  numbers it was judged on. A verdict with no numbers behind it is a claim, not a report, and this bar exists to catch
+ *  exactly that. */
+export const reported = (v) => isThing(v) && typeof v.id === 'string' && v.id !== '' && typeof v.detail === 'string' && v.detail.length > 10 && typeof v.held === 'boolean';
 
 /** eightCounts(p) → whether the run really records a passage count for each of the eight organs */
 export const eightCounts = (p) => Array.isArray(p) && p.length === 8 && p.every((x) => typeof x === 'number' && Number.isFinite(x));
@@ -145,4 +176,4 @@ export const measured = (row) => {
   return true;
 };
 
-export default { CLAIMS, RECORDS, eightCounts, scopeSplit, isThing, answered, measured, whole, verdicts, receipts };
+export default { CLAIMS, RECORDS, eightCounts, scopeSplit, rises, falls, reported, isThing, answered, measured, whole, verdicts, receipts };

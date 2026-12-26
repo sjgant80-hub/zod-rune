@@ -1,6 +1,6 @@
 # The bars, and what the run said
 
-Eighteen pass marks, written down before the runs and frozen by the seal. **Fifteen met, three missed.** The misses stay here
+Twenty-two pass marks, written down before the runs and frozen by the seal. **Nineteen met, three missed.** The misses stay here
 and on the live page, in red, with the cause of each named — a red that names its own fault line is the output of a round and
 is worth more than a flattering number.
 
@@ -37,6 +37,10 @@ refused. The corpus, the task, the three arms, the success criterion and a pre-r
 | **C13** | A valid credential cannot override a behavioural violation | ISOLATE with no credential, ISOLATE with a perfect one — identical |
 | **C14** | The immune layer admits its own running and stops what it has never seen | 100% of held-out ordinary running admitted; scripted and random intruders 100% stopped |
 | **C15** | A dream is inert until wake-review passes it | the answer did not change under a pushed quarantine; all 4 bad dreams held, 4 of 64 flagged |
+| **C19** | The instrument reads true at the ground | the product at depth 0 is **1.000000** — density 1.0000 × signal 1.0000 |
+| **C20** | A reader at depth n holds more and hears less | density 1.00 → 1.00 → 1.54 → 27.12 rises; signal 1.000 → 1.000 → 0.241 → 0.017 falls |
+| **C21** | The pre-registered fold prediction is reported whichever way it went | 1 of 5 held (F1); failed: F2, F3, F4, F5 — each with its numbers |
+| **C22** | The watcher judges from the ground, and is caught when it stops | the live watcher sits at depth 0 and is fit; one carrying an index is caught; returning to ground restores it |
 
 ## Missed — three reds
 
@@ -105,3 +109,61 @@ the-weave's tokeniser strips, so word order never reached the index and those or
 **lowered** the headline from 140/160 to 107/160, because weighting adjacency genuinely hurts on a bag-of-rare-words cue. The
 earlier number is kept at `data/RESULT-structural-bug.json` and is not quoted as a result anywhere, because it was measured on
 a cube that was not the cube the seal describes.
+
+## The fold ladder — why the ninth seat can judge at all
+
+The substrate claim, in one line: **a reader at depth n holds more and hears less.** The eight organs are FOLDED — they hold
+indexes, which are dense, cheap and lossy. The ninth is UNFOLDED — it holds the documents themselves. That is what makes the
+observer fit to judge, and it is not that it is cleverer than the organs: it is **less folded** than they are, so it still
+holds signal they have spent. `returnToGround` is therefore not a courtesy. It is the watcher going back to **depth zero**,
+the only depth at which the ground can be checked.
+
+Four depths, each a real thing a real process really holds, with two numbers measured by different means — density by
+counting, signal by actually attempting the reconstruction and seeing what came back:
+
+| depth | what is held | by | density | signal | product |
+|---|---|---|---|---|---|
+| 0 | the bytes on disk | the ninth seat | 1.00× | 1.000 | **1.000000** |
+| 1 | a verbatim passage | an organ's passages | 1.00× | 1.000 | 1.000 |
+| 2 | the token multiset | an organ's index | 1.54× | 0.241 | 0.371 |
+| 3 | five scalars | all the ninth seat is shown | 27.12× | 0.017 | 0.448 |
+
+### What was predicted before any of it was measured — and what the measurement said
+
+`data/PREREG-FOLD.json`, sealed `ac975453d19b6c9b…` before a single number existed, five predictions each with its
+tolerance and the direction it fails in. **Nothing in `src/` reads that file.** One held.
+
+- **F1 HELD.** At depth zero the product reads **1.000000**, inside a thousandth. The instrument is right, which is the only
+  reason the rest is worth reading.
+- **F2 FAILED.** The product does not hold at 1 beyond the ground: 1.0000, 1.0000, 0.3713, 0.4479, drifting **−0.5521** from
+  depth 0 to depth 3. The invariant is not invariant on this measurement.
+- **F3 FAILED as written** — and the detail matters. Measured density ratios 1.000, 1.540, 17.612 against 1.618 ± 0.25. The
+  first step, depth 0 to 1, **could never have shown a fold ratio**: a document and a verbatim passage of it both stand for
+  themselves, so 1.000 was arithmetic, not evidence. The one step where the ground is really folded — a passage becoming a
+  token multiset — measured **1.540, inside the declared window**. One ratio inside and two outside is a failed prediction,
+  and the one that is inside is reported precisely and **is not banked as a confirmation**.
+- **F4 FAILED.** Signal ratios 1.000, 0.241, 0.069 against 0.618 ± 0.1. Not close.
+- **F5 DOES NOT DISCRIMINATE, and that is a fault in the prediction rather than a result.** It compares the densities of
+  hundreds of *different passages at one depth*, and those vary because passages differ in redundancy, not because folds are
+  discrete. A continuum there is expected under any model whatever, so its failure is **not** evidence against discrete folds
+  and is not reported as any. A real discreteness test needs the same text folded repeatedly; this build has two real folds,
+  too few to space.
+
+### The abstain rule derived from depth — measured, and NOT given the floor
+
+The pre-registration also declared how much of the ground each class of question needs. Run against zod's own sealed data, a
+rule derived from those figures **would have discarded 68 correct answers to prevent 6 incorrect ones.** At depth 2 an index
+holds 0.241 of the ground, and the pre-registration asked for 0.35 to 0.50 on three of the four answerable classes — which the
+organs in fact answer at 100%. The figures were too high by about a factor of two.
+
+So depth **reports** and grounding **decides**. `depthGate` runs on every turn and records what it would have decided, with
+the signal available and the signal required, so a refusal can be audited against numbers nobody chose afterwards — and so can
+an answer. Wiring it to decide would have shipped a worse product, and that is a measurement written into `data/FOLD.json`,
+not a preference.
+
+### The watcher's own depth is the pride failure, made measurable
+
+The baselines the ninth seat keeps are about the **organs**, not the documents: they fold no ground, so it is still at depth
+zero. A watcher that starts carrying an index of the corpus, a cache of its own answers, or documents it derived itself has
+begun to be a ninth worker — and that is exactly the failure this estate has been circling under a dozen names. It is now
+reported, with the reason named, and `toGround` unfolds it: **.618 as an operation**.

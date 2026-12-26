@@ -1,7 +1,7 @@
 {
  "witness": "v0.6",
- "total": 613,
- "killed": 613,
+ "total": 703,
+ "killed": 703,
  "clean": true,
  "files": {
   "src/addr.mjs": {
@@ -77,8 +77,8 @@
    "clean": true
   },
   "src/claims.mjs": {
-   "total": 103,
-   "killed": 103,
+   "total": 150,
+   "killed": 150,
    "ignored": 0,
    "clean": true
   },
@@ -89,8 +89,14 @@
    "clean": true
   },
   "src/organism.mjs": {
-   "total": 85,
-   "killed": 85,
+   "total": 86,
+   "killed": 86,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/fold.mjs": {
+   "total": 42,
+   "killed": 42,
    "ignored": 0,
    "clean": true
   }

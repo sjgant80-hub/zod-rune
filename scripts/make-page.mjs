@@ -21,10 +21,10 @@ export const KERNELS = [
   // and this build's own, so the live page runs the gated logic rather than a copy of it
   ['SEAL', 'src/seal.mjs'], ['ADDR', 'src/addr.mjs'], ['BASE', 'src/baseline.mjs'], ['CODING', 'src/coding.mjs'],
   ['ORGAN', 'src/organ.mjs'], ['NULLS', 'src/nulls.mjs'], ['FIELD', 'src/field.mjs'], ['DUALMAP', 'src/dualmap.mjs'],
-  ['RECEIPT', 'src/receipt.mjs'], ['CLAIMS', 'src/claims.mjs'],
+  ['RECEIPT', 'src/receipt.mjs'], ['FOLD', 'src/fold.mjs'], ['CLAIMS', 'src/claims.mjs'],
 ];
 // what bake() writes into the page: these ids, and every data-bind
-export const BAKED = ['facet', 'receipts', 'claimStack', 'barText', 'headline', 'headlineWhy', 'diagram', 'turnTrace', 'organStack', 'paperBody'];
+export const BAKED = ['facet', 'receipts', 'claimStack', 'barText', 'headline', 'headlineWhy', 'diagram', 'turnTrace', 'organStack', 'foldLadder', 'foldPred', 'paperBody'];
 const LF = (s) => s.split('\r\n').join('\n');
 const nsOf = (spec, from) => {
   const name = spec.split('/').pop();

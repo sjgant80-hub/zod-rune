@@ -150,7 +150,7 @@ function renderPaper() {
 
 function render() {
   const bars = renderClaims();
-  renderReceipts(); renderHeadline(); renderDiagram(); renderTrace(); renderOrgans(); renderPaper();
+  renderReceipts(); renderHeadline(); renderDiagram(); renderTrace(); renderOrgans(); renderFold(); renderPaper();
   $('facet').textContent = RUN ? `${bars.met} of ${bars.total} bars met · ${bars.missed} missed, kept on this page in red` : 'Sealing now.';
   try { if (typeof CRYSTAL !== 'undefined' && CRYSTAL.mount) CRYSTAL.mount($('crystal'), CLAIMS.verdicts(RUN).map((c) => c.pass)); } catch {}
   try { if (typeof HOUSE !== 'undefined' && HOUSE.start) HOUSE.start(); } catch {}
@@ -300,3 +300,30 @@ function askLive() {
 }
 if ($('askBtn')) $('askBtn').addEventListener('click', askLive);
 if ($('q')) $('q').addEventListener('keydown', (e) => { if (e.key === 'Enter') askLive(); });
+
+// ── the fold ladder: why the ninth seat can judge, and what the prediction about it did ──────────
+function renderFold() {
+  const F = RUN && RUN.fold ? RUN.fold : null;
+  if (F === null || !Array.isArray(F.rows)) { $('foldLadder').innerHTML = 'Sealing now.'; $('foldPred').innerHTML = 'Sealing now.'; return; }
+  const row = (k, v, note) => `<div class="srow"><div class="sid">${esc(k)}</div><div class="sbody">${v}${note ? `<div class="sbar">${note}</div>` : ''}</div></div>`;
+  const held = ['the bytes on disk', 'a verbatim passage of it', 'the token multiset', 'five scalars'];
+  const who = ['the ninth seat', "an organ's passages", "an organ's index", 'all the ninth seat is shown'];
+  const lost = ['nothing', 'the rest of the document', 'order, surface, punctuation', 'which passage it was'];
+  $('foldLadder').innerHTML = F.rows.map((r) => row(
+    `depth ${r.n}`,
+    `density <b>${n2(r.density)}×</b> · signal <b>${n3(r.signal)}</b> · product <b>${n3(r.product)}</b>`,
+    `${esc(held[r.n] || '')} — ${esc(who[r.n] || '')}`,
+  )).join('') + row('the watcher', `depth <b>${RUN.organs && RUN.organs.fold ? RUN.organs.fold.liveDepth : '—'}</b> · signal <b>${RUN.organs && RUN.organs.fold ? n3(RUN.organs.fold.liveSignal) : '—'}</b> · fit to judge`, 'one carrying an index of your files is caught');
+
+  const v = Array.isArray(F.verdicts) ? F.verdicts : [];
+  const heldN = v.filter((x) => x.held).length;
+  $('foldPred').innerHTML = [
+    ...F.rows.map((r) => row(`depth ${r.n}`, `<b>${esc(held[r.n] || '')}</b>`, `held by ${esc(who[r.n] || '')} · loses ${esc(lost[r.n] || '')} · density ${n2(r.density)}×, signal ${n3(r.signal)}, product ${n3(r.product)}`)),
+    row('the watcher', '<b>it keeps baselines about the ORGANS, which fold no ground</b>', 'A watcher carrying an index of your documents, a cache of its own answers, or documents it derived itself has begun to be a ninth worker. It is reported unfit to judge with the reason named, and returning it to the ground restores it.'),
+    row('the rule', `<b>${heldN} of ${v.length}</b> predictions held`, 'sealed in data/PREREG-FOLD.json before a single number was measured, each with its tolerance and the direction it fails in. Nothing in the kernel reads that file.'),
+    ...v.map((x) => row(x.id, `${x.held ? '<span class="tag ok">held</span>' : '<span class="tag bad">failed</span>'} ${esc(x.says)}`, `${esc(x.detail)}${x.note ? ` <b>${esc(x.note)}</b>` : ''}`)),
+    row('the real fold', F.realFoldDensityRatio ? `<b>${n3(F.realFoldDensityRatio)}×</b> at the one step where the ground is actually folded` : 'not measured',
+      'A document and a verbatim passage of it both stand for themselves, so that step could never show a fold ratio. The one real fold — a passage becoming a token multiset — measured inside the declared window. One ratio inside and two outside is a failed prediction as written, and it is not banked as a confirmation.'),
+    row('what F5 could not test', '<b>it does not discriminate</b>', 'It compares different passages at one depth, and those vary because passages differ in redundancy, not because folds are discrete. A continuum there is expected under any model, so its failure is NOT evidence against discrete folds. A real test needs the same text folded repeatedly; this build has two real folds, too few to space.'),
+  ].join('');
+}

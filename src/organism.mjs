@@ -23,6 +23,7 @@ import { freshWatcher, observeField, surface, select, abstain, returnToGround, p
 import { judge, RULING } from './dualmap.mjs';
 import { witness } from './receipt.mjs';
 import { slices, reader as groundReader } from './corpus.mjs';
+import { GROUND, fitToJudge, unfold } from './fold.mjs';
 import { terms } from '../vendor/weave/recall.mjs';
 
 export { REFUSAL, VERDICT, MODE, RULING };
@@ -169,6 +170,12 @@ export function ask(body, question, opts) {
 
   // step 4: the verdict, read off the decision table
   const verdict = verdictOf(spoke, ruling, ground.closed);
+
+  // THE WATCHER'S OWN DEPTH. The ninth seat judges because it is LESS FOLDED than the organs, not because it is cleverer:
+  // it still holds the documents they have reduced to indexes, so it is the only reader that can check them. A watcher that
+  // starts carrying folded corpus of its own has begun to be a ninth worker, and that is the pride failure measured rather
+  // than inferred from a share of closed circuits. src/fold.mjs.
+  const fit = fitToJudge(body && body.watcher);
   if (body && typeof body === 'object') {
     body.watcher = ground.closed === true
       ? { ...body.watcher, grounded: body.watcher.grounded + 1, [modeKey(sel.mode)]: body.watcher[modeKey(sel.mode)] + 1 }
@@ -200,7 +207,8 @@ export function ask(body, question, opts) {
   // "withheld" would be a false account of what happened — nothing was formed and nothing was held back.
   const said2 = isThing(spoke) ? { quote: str(spoke.quote), source: str(spoke.source) } : { quote: '', source: '' };
   receipt.says = voiceOf(verdict, { ...said2, groundWhy: ground.why, seam: ab.why === 'seam', spoke: isThing(spoke), ruling });
-  receipt._sur = sur; receipt._outs = outs; receipt._sel = sel; receipt._abstain = ab; receipt._ruling = ruling;
+  receipt.fold = { readAt: GROUND, watcherDepth: fit.depth, signalFraction: fit.signalFraction, fitToJudge: fit.fit, why: fit.why };
+  receipt._sur = sur; receipt._outs = outs; receipt._sel = sel; receipt._abstain = ab; receipt._ruling = ruling; receipt._fit = fit;
   return receipt;
 }
 
@@ -277,5 +285,12 @@ export function bodyCheck() {
   return { diameter: DIAMETER, syncsInThree: synced(3), syncsInTwo: synced(2), vertices: N, labels: Array.from({ length: N }, (_, i) => label(i)) };
 }
 
+/** toGround(body) → RETURN TO GROUND AS AN OPERATION: unfold everything the watcher is carrying and hand it back at depth
+ *  zero. .618 stated as a verb. A new body; the old one is untouched. */
+export function toGround(body) {
+  if (!isThing(body)) return body;
+  return { ...body, watcher: unfold(body.watcher) };
+}
+
 export { prideCheck };
-export default { grow, ask, readCube, presence, isThing, modeKey, speakerOf, verdictOf, voiceOf, chosenReading, plurality, bestByCoverage, voteAnswer, bestSingle, bodyCheck, prideCheck, REFUSAL, VERDICT, MODE, RULING };
+export default { grow, ask, readCube, presence, toGround, isThing, modeKey, speakerOf, verdictOf, voiceOf, chosenReading, plurality, bestByCoverage, voteAnswer, bestSingle, bodyCheck, prideCheck, REFUSAL, VERDICT, MODE, RULING };
