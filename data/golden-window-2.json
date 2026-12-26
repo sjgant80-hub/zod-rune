@@ -1,0 +1,242 @@
+[
+  {
+    "region": "LON",
+    "command": "read",
+    "hour": 17,
+    "priv": "user"
+  },
+  {
+    "region": "LON",
+    "command": "read",
+    "hour": 17,
+    "priv": "user"
+  },
+  {
+    "region": "NW",
+    "command": "read",
+    "hour": 17,
+    "priv": "user"
+  },
+  {
+    "region": "SE",
+    "command": "read",
+    "hour": 17,
+    "priv": "user"
+  },
+  {
+    "region": "SW",
+    "command": "read",
+    "hour": 17,
+    "priv": "user"
+  },
+  {
+    "region": "NE",
+    "command": "read",
+    "hour": 17,
+    "priv": "user"
+  },
+  {
+    "region": "EU",
+    "command": "read",
+    "hour": 17,
+    "priv": "user"
+  },
+  {
+    "region": "US",
+    "command": "read",
+    "hour": 17,
+    "priv": "user"
+  },
+  {
+    "region": "ASIA",
+    "command": "read",
+    "hour": 17,
+    "priv": "user"
+  },
+  {
+    "region": "LON",
+    "command": "config",
+    "hour": 17,
+    "priv": "elevated"
+  },
+  {
+    "region": "LON",
+    "command": "deploy",
+    "hour": 17,
+    "priv": "elevated"
+  },
+  {
+    "region": "LON",
+    "command": "test",
+    "hour": 17,
+    "priv": "user"
+  },
+  {
+    "region": "LON",
+    "command": "read",
+    "hour": 16,
+    "priv": "user"
+  },
+  {
+    "region": "LON",
+    "command": "read",
+    "hour": 16,
+    "priv": "user"
+  },
+  {
+    "region": "NW",
+    "command": "read",
+    "hour": 16,
+    "priv": "user"
+  },
+  {
+    "region": "SE",
+    "command": "read",
+    "hour": 16,
+    "priv": "user"
+  },
+  {
+    "region": "SW",
+    "command": "read",
+    "hour": 16,
+    "priv": "user"
+  },
+  {
+    "region": "NE",
+    "command": "read",
+    "hour": 16,
+    "priv": "user"
+  },
+  {
+    "region": "EU",
+    "command": "read",
+    "hour": 16,
+    "priv": "user"
+  },
+  {
+    "region": "US",
+    "command": "read",
+    "hour": 16,
+    "priv": "user"
+  },
+  {
+    "region": "ASIA",
+    "command": "read",
+    "hour": 16,
+    "priv": "user"
+  },
+  {
+    "region": "LON",
+    "command": "config",
+    "hour": 16,
+    "priv": "elevated"
+  },
+  {
+    "region": "LON",
+    "command": "deploy",
+    "hour": 16,
+    "priv": "elevated"
+  },
+  {
+    "region": "LON",
+    "command": "test",
+    "hour": 16,
+    "priv": "user"
+  },
+  {
+    "region": "LON",
+    "command": "read",
+    "hour": 19,
+    "priv": "user"
+  },
+  {
+    "region": "LON",
+    "command": "read",
+    "hour": 19,
+    "priv": "user"
+  },
+  {
+    "region": "NW",
+    "command": "read",
+    "hour": 19,
+    "priv": "user"
+  },
+  {
+    "region": "SE",
+    "command": "read",
+    "hour": 19,
+    "priv": "user"
+  },
+  {
+    "region": "SW",
+    "command": "read",
+    "hour": 19,
+    "priv": "user"
+  },
+  {
+    "region": "NE",
+    "command": "read",
+    "hour": 19,
+    "priv": "user"
+  },
+  {
+    "region": "EU",
+    "command": "read",
+    "hour": 19,
+    "priv": "user"
+  },
+  {
+    "region": "US",
+    "command": "read",
+    "hour": 19,
+    "priv": "user"
+  },
+  {
+    "region": "ASIA",
+    "command": "read",
+    "hour": 19,
+    "priv": "user"
+  },
+  {
+    "region": "LON",
+    "command": "config",
+    "hour": 19,
+    "priv": "elevated"
+  },
+  {
+    "region": "LON",
+    "command": "deploy",
+    "hour": 19,
+    "priv": "elevated"
+  },
+  {
+    "region": "LON",
+    "command": "test",
+    "hour": 19,
+    "priv": "user"
+  },
+  {
+    "region": "LON",
+    "command": "read",
+    "hour": 13,
+    "priv": "user"
+  },
+  {
+    "region": "LON",
+    "command": "read",
+    "hour": 13,
+    "priv": "user"
+  },
+  {
+    "region": "NW",
+    "command": "read",
+    "hour": 13,
+    "priv": "user"
+  },
+  {
+    "region": "SE",
+    "command": "read",
+    "hour": 13,
+    "priv": "user"
+  }
+]

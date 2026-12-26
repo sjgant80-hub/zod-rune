@@ -1,0 +1,141 @@
+{
+  "sealed": "2026-12-26",
+  "build": "zod",
+  "round": 1,
+  "substrate": "topology",
+  "what": "A real distributed 8+1 Konomi cube with differentiated organs and a GEP entropy surface in the ninth seat, measured against the show of hands.",
+  "corpus": {
+    "what": "Sixty public-domain Project Gutenberg texts, fetched for this test, whose ids appear in no prior round of any estate build. Nothing in this repository was fitted on them.",
+    "documents": 60,
+    "chars": 16860518,
+    "sha": "248b047623a62b63c6e2ef2bebe9f0aad6e830e9f51be5a1390823c86ff9d266",
+    "ids": [
+      "1200",
+      "1237",
+      "1274",
+      "1311",
+      "1348",
+      "1385",
+      "1422",
+      "1459",
+      "1496",
+      "1533",
+      "1607",
+      "1644",
+      "1718",
+      "1755",
+      "1792",
+      "1829",
+      "1866",
+      "1903",
+      "1940",
+      "1977",
+      "2014",
+      "2051",
+      "2125",
+      "2162",
+      "2199",
+      "2236",
+      "2273",
+      "2310",
+      "2347",
+      "2384",
+      "2421",
+      "2458",
+      "2495",
+      "2532",
+      "2569",
+      "2606",
+      "2643",
+      "2717",
+      "2754",
+      "2791",
+      "2828",
+      "2865",
+      "2902",
+      "2976",
+      "3013",
+      "3050",
+      "3087",
+      "3124",
+      "3161",
+      "3198",
+      "3235",
+      "3272",
+      "3309",
+      "3346",
+      "3383",
+      "3420",
+      "3457",
+      "3494",
+      "3531",
+      "3568"
+    ],
+    "rederive": "fetch https://www.gutenberg.org/cache/epub/<id>/pg<id>.txt for each id, cut everything up to and including the *** START OF *** line and everything from the *** END OF *** line, trim, and keep the texts over 4000 characters"
+  },
+  "task": {
+    "what": "Grounded citation at PASSAGE level. A question is a cue of distinctive words taken from ONE PASSAGE of one document, out of roughly twelve thousand passages across the corpus. The organism must answer by QUOTING text, and the answer is RIGHT when the quoted text comes from the same document AND its character range overlaps the source passage. Granularity-neutral: an organ reading at sentence scope and one reading at paragraph scope are both judged on overlap, so no axis of the cube is favoured. Some cues are words that appear in NO passage: those must come back as a real null, and any answer to one is WRONG.",
+    "generator": "konomi-mesh/src/quiz.mjs, vendored byte for byte, run over PASSAGES rather than whole documents — cue6, cue3, cue2, gist (answerable) and foreign, mixed (must refuse)",
+    "seed": 20261226,
+    "perKind": 40,
+    "unit": "the passage the quoted text overlaps",
+    "passages": "paragraphs of at least 400 characters, in document order"
+  },
+  "arms": [
+    {
+      "id": "organism",
+      "what": "the full 8+1: eight differentiated organs with the entropy surface in the ninth seat reading their FIELD and selecting which one speaks"
+    },
+    {
+      "id": "vote",
+      "what": "THE BASELINE. The same eight organs on the same slices with the same axes, combined in the OUTPUT lane by plurality over their answers — the show of hands that was femto-cube round 5's ceiling"
+    },
+    {
+      "id": "best-single",
+      "what": "the best single organ by its own coverage, no combiner at all — round 5 found the whole equalled the best part, so the best part is on the table"
+    }
+  ],
+  "criterion": {
+    "primary": "On the answerable kinds (cue6, cue3, cue2, gist) the organism cites the right document on strictly MORE questions than the vote, and the difference is significant by an exact two-sided McNemar sign test at p < 0.05.",
+    "null": "On the unanswerable kinds (foreign, mixed) the organism returns a real null on at least 95% of them.",
+    "cost": "The ninth seat's field read costs under 5% of one organ's inference, measured as wall-clock over the whole test and reported against the MEDIAN organ, not the dearest.",
+    "tie": "A tie or a loss against the vote is a RED, reported with its cause named. It does not stop the organism being reported as what it is."
+  },
+  "prereg": {
+    "what": "A pre-registered prediction that is allowed to fail. It sets no parameter in this build: COAST is fixed at 0.25 in src/field.mjs — a quarter — and nothing here touches it.",
+    "prediction": "The coasting threshold that maximises the organism's citation accuracy, swept over the gradient range after the sealed run, falls in [0.568, 0.668].",
+    "honesty": "Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — \"Entropy-Address Equivalence as a Candidate Bridge to Spacetime Geometry,\" September 2026, sections 6 and 12, forbid choosing a weighting metric because it makes a desired result appear, and forbid inserting a preferred geometry before the underlying bridge has earned it. This prediction is recorded before the run, reported whether it holds or fails, and is not permitted to change the build."
+  },
+  "parameters_fixed_before_the_run": {
+    "ALPHA": 1,
+    "BETA": 1,
+    "K": 1,
+    "W": 64,
+    "COAST": 0.25,
+    "PRIOR": {
+      "mean": 0.5,
+      "sd": 0.2,
+      "n": 4
+    },
+    "MIN_COVERAGE": 0.75,
+    "MIN_MARGIN": 0.02,
+    "TOPK": 8,
+    "TOL": 64,
+    "SEVERE": 0.6,
+    "SUPPORTED": 0.6,
+    "HOME_BOOST": 1.25,
+    "ORDER_WEIGHT": 3
+  },
+  "supersedes": {
+    "seal": "894bed277f735bd8bd08d8a0a6afb75664d04015ba22606c23f8df6984adfb77",
+    "why": "the +1 had a choice on 1 question of 240: disjoint slices left at most one able organ per question, and four structural organs indexed adjacent pairs only and so could answer no bag-of-words cue. Both faults were read off the organs own behaviour, not off an arm comparison. See data/SEAL-HISTORY.md.",
+    "priorResult": "data/RESULT-seal2-tie.json",
+    "priorVerdict": "tie-red"
+  },
+  "configuration": {
+    "corpus_per_organ": "the whole corpus; each organ emphasises its own slice at HOME_BOOST 1.25",
+    "structural": "words and adjacent pairs, pairs weighted ORDER_WEIGHT 3",
+    "differentiation": "three reading axes (form, scope, coding) plus the home slice emphasis"
+  },
+  "sha": "4b664800e75db6ba049b4b94960278d3545b8d7c800ba759f069552a603230d1"
+}

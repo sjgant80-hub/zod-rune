@@ -1,0 +1,141 @@
+{
+  "nativeNull": {
+    "readerRank": 4,
+    "basisCount": 4,
+    "blind": [
+      {
+        "k": 0,
+        "nonZero": true,
+        "annihilates": true,
+        "seam": {
+          "nul": true,
+          "lit": 0,
+          "shadow": 134217728,
+          "share": 0
+        },
+        "gated": {
+          "nul": true,
+          "lit": 0,
+          "shadow": 134217728,
+          "share": 0
+        }
+      },
+      {
+        "k": 1,
+        "nonZero": true,
+        "annihilates": true,
+        "seam": {
+          "nul": true,
+          "lit": 0,
+          "shadow": 134217728,
+          "share": 0
+        },
+        "gated": {
+          "nul": true,
+          "lit": 0,
+          "shadow": 134217728,
+          "share": 0
+        }
+      },
+      {
+        "k": 2,
+        "nonZero": true,
+        "annihilates": true,
+        "seam": {
+          "nul": true,
+          "lit": 0,
+          "shadow": 134217728,
+          "share": 0
+        },
+        "gated": {
+          "nul": true,
+          "lit": 0,
+          "shadow": 134217728,
+          "share": 0
+        }
+      },
+      {
+        "k": 3,
+        "nonZero": true,
+        "annihilates": true,
+        "seam": {
+          "nul": true,
+          "lit": 0,
+          "shadow": 134217728,
+          "share": 0
+        },
+        "gated": {
+          "nul": true,
+          "lit": 0,
+          "shadow": 134217728,
+          "share": 0
+        }
+      }
+    ],
+    "liveVerdict": "null",
+    "liveSays": "I don't have that in my memory."
+  },
+  "conscience": {
+    "perfectPositivePending": {
+      "ruling": "pending",
+      "at": "unknown",
+      "positive": 1,
+      "negMax": 1
+    },
+    "perfectPositiveBlocked": {
+      "ruling": "block",
+      "at": "irreversible",
+      "severity": 0.7,
+      "support": 1,
+      "positive": 1
+    },
+    "blockCase": {
+      "ruling": "block",
+      "at": "harm",
+      "severity": 0.9,
+      "support": 1,
+      "positive": 0.6666666666666666
+    },
+    "pendingCase": {
+      "ruling": "pending",
+      "at": "unknown",
+      "resolve": "a readable source document — the ground could not be touched"
+    },
+    "positiveCanCompensate": false
+  },
+  "immune": {
+    "calibratedOn": 120,
+    "heldOrdinaryAdmittedPct": 100,
+    "drainVerdict": "ISOLATE",
+    "stormVerdict": "ISOLATE",
+    "scriptedStoppedPct": 100,
+    "randomStoppedPct": 100,
+    "credentialCannotSave": {
+      "same": true,
+      "verdictNoCred": "ISOLATE",
+      "verdictPerfectCred": "ISOLATE"
+    }
+  },
+  "sleep": {
+    "looked": 713,
+    "candidates": 60,
+    "badInjected": 4,
+    "quarantined": 64,
+    "wakeOk": true,
+    "mayCommit": 60,
+    "held": 4,
+    "allBadHeld": true,
+    "inert": true,
+    "committedWouldAdd": 60
+  },
+  "receipt": {
+    "wellFormed": true,
+    "rederives": true,
+    "tamperRefused": true,
+    "openCircuitDetected": true,
+    "prideDetected": true,
+    "sha": "566162f8ef162b8134793714b631ce7d97f9850757af60dee10390d1782f67c9",
+    "verdict": "null",
+    "says": "I don't have that in my memory."
+  }
+}

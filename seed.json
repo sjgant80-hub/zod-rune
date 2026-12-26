@@ -1,0 +1,602 @@
+{
+  "genome": "1",
+  "name": "zod",
+  "kind": "repo",
+  "purpose": "A sovereign distributed mind you run on your own machines: eight organs read your own files eight different ways and a silent ninth seat above them decides which one speaks, or that none should. Every answer quotes your file or honestly refuses, and carries a sealed receipt a stranger can re-derive.",
+  "lane": {
+    "id": "zod-claims",
+    "accepts": "a recorded run: how many problems were planned, and a record for each",
+    "refuses": "anything that is not a run"
+  },
+  "interface": {
+    "in": "{\"planned\":2,\"records\":[{\"before\":false,\"after\":true},{\"before\":true,\"after\":true}]}",
+    "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
+  },
+  "judge": {
+    "what": "a run is verified only when every pre-registered claim passes on it",
+    "run": "node genome/judge.mjs",
+    "cases": {
+      "good": {
+        "sealed": {
+          "body": {
+            "vertices": 8,
+            "diameter": 3,
+            "syncsInThree": true,
+            "syncsInTwo": false
+          },
+          "organPassages": [
+            388534,
+            388534,
+            50757,
+            50757,
+            388534,
+            388534,
+            50757,
+            50757
+          ],
+          "answerable": {
+            "organism": {
+              "n": 160,
+              "right": 150,
+              "pct": 93.75
+            },
+            "vote": {
+              "n": 160,
+              "right": 140,
+              "pct": 87.5
+            },
+            "best": {
+              "n": 160,
+              "right": 140,
+              "pct": 87.5
+            }
+          },
+          "mustRefuse": {
+            "organism": {
+              "n": 80,
+              "right": 80,
+              "pct": 100
+            },
+            "vote": {
+              "n": 80,
+              "right": 80,
+              "pct": 100
+            }
+          },
+          "mcnemar": {
+            "organismOnly": 12,
+            "voteOnly": 2,
+            "p": 0.013,
+            "margin": 10
+          },
+          "disagreement": {
+            "answerable": 160,
+            "twoOrMoreAble": 120,
+            "agree": 60,
+            "disagree": 60
+          }
+        },
+        "wire": {
+          "lan": "192.168.0.4",
+          "distinctPids": 9,
+          "overBudgetRefused": true,
+          "routing": [
+            {
+              "to": "001",
+              "distance": 1,
+              "arrived": true,
+              "hops": 1
+            },
+            {
+              "to": "011",
+              "distance": 2,
+              "arrived": true,
+              "hops": 2
+            },
+            {
+              "to": "111",
+              "distance": 3,
+              "arrived": true,
+              "hops": 3
+            }
+          ],
+          "centreStats": {
+            "watcher": {
+              "grounded": 3,
+              "open": 0
+            }
+          }
+        },
+        "organs": {
+          "nativeNull": {
+            "blind": [
+              {
+                "nonZero": true,
+                "annihilates": true,
+                "seam": {
+                  "nul": true
+                },
+                "gated": {
+                  "nul": true
+                }
+              },
+              {
+                "nonZero": true,
+                "annihilates": true,
+                "seam": {
+                  "nul": true
+                },
+                "gated": {
+                  "nul": true
+                }
+              },
+              {
+                "nonZero": true,
+                "annihilates": true,
+                "seam": {
+                  "nul": true
+                },
+                "gated": {
+                  "nul": true
+                }
+              },
+              {
+                "nonZero": true,
+                "annihilates": true,
+                "seam": {
+                  "nul": true
+                },
+                "gated": {
+                  "nul": true
+                }
+              }
+            ]
+          },
+          "conscience": {
+            "perfectPositiveBlocked": {
+              "ruling": "block",
+              "at": "irreversible",
+              "severity": 0.7,
+              "support": 1,
+              "positive": 1
+            },
+            "pendingCase": {
+              "ruling": "pending",
+              "at": "unknown",
+              "resolve": "a readable source document"
+            },
+            "positiveCanCompensate": false
+          },
+          "immune": {
+            "heldOrdinaryAdmittedPct": 100,
+            "scriptedStoppedPct": 100,
+            "randomStoppedPct": 100,
+            "credentialCannotSave": {
+              "same": true,
+              "verdictNoCred": "ISOLATE",
+              "verdictPerfectCred": "ISOLATE"
+            }
+          },
+          "sleep": {
+            "inert": true,
+            "allBadHeld": true,
+            "badInjected": 4,
+            "held": 4,
+            "quarantined": 64
+          },
+          "receipt": {
+            "wellFormed": true,
+            "rederives": true,
+            "tamperRefused": true,
+            "openCircuitDetected": true,
+            "prideDetected": true
+          }
+        },
+        "cost": {
+          "shareOfMedianPct": 2.1,
+          "shareOfCheapestPct": 2.4,
+          "shareOfAllEightPct": 0.3,
+          "medianOrganMs": 0.37,
+          "plusOneMs": 0.0078,
+          "arithmetic": {
+            "total": 378
+          }
+        }
+      },
+      "bad": {
+        "sealed": {
+          "body": {
+            "vertices": 8,
+            "diameter": 3,
+            "syncsInThree": true,
+            "syncsInTwo": false
+          },
+          "organPassages": [
+            388534,
+            388534,
+            50757,
+            50757,
+            388534,
+            388534,
+            50757,
+            50757
+          ],
+          "answerable": {
+            "organism": {
+              "n": 160,
+              "right": 150,
+              "pct": 93.75
+            },
+            "vote": {
+              "n": 160,
+              "right": 140,
+              "pct": 87.5
+            },
+            "best": {
+              "n": 160,
+              "right": 140,
+              "pct": 87.5
+            }
+          },
+          "mustRefuse": {
+            "organism": {
+              "n": 80,
+              "right": 80,
+              "pct": 100
+            },
+            "vote": {
+              "n": 80,
+              "right": 80,
+              "pct": 100
+            }
+          },
+          "mcnemar": {
+            "organismOnly": 12,
+            "voteOnly": 2,
+            "p": 0.013,
+            "margin": 10
+          },
+          "disagreement": {
+            "answerable": 160,
+            "twoOrMoreAble": 120,
+            "agree": 60,
+            "disagree": 60
+          }
+        },
+        "wire": {
+          "lan": "192.168.0.4",
+          "distinctPids": 9,
+          "overBudgetRefused": true,
+          "routing": [
+            {
+              "to": "001",
+              "distance": 1,
+              "arrived": true,
+              "hops": 1
+            },
+            {
+              "to": "011",
+              "distance": 2,
+              "arrived": true,
+              "hops": 2
+            },
+            {
+              "to": "111",
+              "distance": 3,
+              "arrived": true,
+              "hops": 3
+            }
+          ],
+          "centreStats": {
+            "watcher": {
+              "grounded": 1,
+              "open": 9
+            }
+          }
+        },
+        "organs": {
+          "nativeNull": {
+            "blind": [
+              {
+                "nonZero": true,
+                "annihilates": true,
+                "seam": {
+                  "nul": true
+                },
+                "gated": {
+                  "nul": true
+                }
+              },
+              {
+                "nonZero": true,
+                "annihilates": true,
+                "seam": {
+                  "nul": true
+                },
+                "gated": {
+                  "nul": true
+                }
+              },
+              {
+                "nonZero": true,
+                "annihilates": true,
+                "seam": {
+                  "nul": true
+                },
+                "gated": {
+                  "nul": true
+                }
+              },
+              {
+                "nonZero": true,
+                "annihilates": true,
+                "seam": {
+                  "nul": true
+                },
+                "gated": {
+                  "nul": true
+                }
+              }
+            ]
+          },
+          "conscience": {
+            "perfectPositiveBlocked": {
+              "ruling": "block",
+              "at": "irreversible",
+              "severity": 0.7,
+              "support": 1,
+              "positive": 1
+            },
+            "pendingCase": {
+              "ruling": "pending",
+              "at": "unknown",
+              "resolve": "a readable source document"
+            },
+            "positiveCanCompensate": false
+          },
+          "immune": {
+            "heldOrdinaryAdmittedPct": 100,
+            "scriptedStoppedPct": 100,
+            "randomStoppedPct": 100,
+            "credentialCannotSave": {
+              "same": true,
+              "verdictNoCred": "ISOLATE",
+              "verdictPerfectCred": "ISOLATE"
+            }
+          },
+          "sleep": {
+            "inert": true,
+            "allBadHeld": true,
+            "badInjected": 4,
+            "held": 4,
+            "quarantined": 64
+          },
+          "receipt": {
+            "wellFormed": true,
+            "rederives": true,
+            "tamperRefused": true,
+            "openCircuitDetected": false,
+            "prideDetected": true
+          }
+        },
+        "cost": {
+          "shareOfMedianPct": 2.1,
+          "shareOfCheapestPct": 2.4,
+          "shareOfAllEightPct": 0.3,
+          "medianOrganMs": 0.37,
+          "plusOneMs": 0.0078,
+          "arithmetic": {
+            "total": 378
+          }
+        }
+      }
+    }
+  },
+  "boundary": {
+    "run": "node genome/lane.mjs",
+    "inLane": {
+      "sealed": {
+        "body": {
+          "vertices": 8,
+          "diameter": 3,
+          "syncsInThree": true,
+          "syncsInTwo": false
+        },
+        "organPassages": [
+          388534,
+          388534,
+          50757,
+          50757,
+          388534,
+          388534,
+          50757,
+          50757
+        ],
+        "answerable": {
+          "organism": {
+            "n": 160,
+            "right": 150,
+            "pct": 93.75
+          },
+          "vote": {
+            "n": 160,
+            "right": 140,
+            "pct": 87.5
+          },
+          "best": {
+            "n": 160,
+            "right": 140,
+            "pct": 87.5
+          }
+        },
+        "mustRefuse": {
+          "organism": {
+            "n": 80,
+            "right": 80,
+            "pct": 100
+          },
+          "vote": {
+            "n": 80,
+            "right": 80,
+            "pct": 100
+          }
+        },
+        "mcnemar": {
+          "organismOnly": 12,
+          "voteOnly": 2,
+          "p": 0.013,
+          "margin": 10
+        },
+        "disagreement": {
+          "answerable": 160,
+          "twoOrMoreAble": 120,
+          "agree": 60,
+          "disagree": 60
+        }
+      },
+      "wire": {
+        "lan": "192.168.0.4",
+        "distinctPids": 9,
+        "overBudgetRefused": true,
+        "routing": [
+          {
+            "to": "001",
+            "distance": 1,
+            "arrived": true,
+            "hops": 1
+          },
+          {
+            "to": "011",
+            "distance": 2,
+            "arrived": true,
+            "hops": 2
+          },
+          {
+            "to": "111",
+            "distance": 3,
+            "arrived": true,
+            "hops": 3
+          }
+        ],
+        "centreStats": {
+          "watcher": {
+            "grounded": 3,
+            "open": 0
+          }
+        }
+      },
+      "organs": {
+        "nativeNull": {
+          "blind": [
+            {
+              "nonZero": true,
+              "annihilates": true,
+              "seam": {
+                "nul": true
+              },
+              "gated": {
+                "nul": true
+              }
+            },
+            {
+              "nonZero": true,
+              "annihilates": true,
+              "seam": {
+                "nul": true
+              },
+              "gated": {
+                "nul": true
+              }
+            },
+            {
+              "nonZero": true,
+              "annihilates": true,
+              "seam": {
+                "nul": true
+              },
+              "gated": {
+                "nul": true
+              }
+            },
+            {
+              "nonZero": true,
+              "annihilates": true,
+              "seam": {
+                "nul": true
+              },
+              "gated": {
+                "nul": true
+              }
+            }
+          ]
+        },
+        "conscience": {
+          "perfectPositiveBlocked": {
+            "ruling": "block",
+            "at": "irreversible",
+            "severity": 0.7,
+            "support": 1,
+            "positive": 1
+          },
+          "pendingCase": {
+            "ruling": "pending",
+            "at": "unknown",
+            "resolve": "a readable source document"
+          },
+          "positiveCanCompensate": false
+        },
+        "immune": {
+          "heldOrdinaryAdmittedPct": 100,
+          "scriptedStoppedPct": 100,
+          "randomStoppedPct": 100,
+          "credentialCannotSave": {
+            "same": true,
+            "verdictNoCred": "ISOLATE",
+            "verdictPerfectCred": "ISOLATE"
+          }
+        },
+        "sleep": {
+          "inert": true,
+          "allBadHeld": true,
+          "badInjected": 4,
+          "held": 4,
+          "quarantined": 64
+        },
+        "receipt": {
+          "wellFormed": true,
+          "rederives": true,
+          "tamperRefused": true,
+          "openCircuitDetected": true,
+          "prideDetected": true
+        }
+      },
+      "cost": {
+        "shareOfMedianPct": 2.1,
+        "shareOfCheapestPct": 2.4,
+        "shareOfAllEightPct": 0.3,
+        "medianOrganMs": 0.37,
+        "plusOneMs": 0.0078,
+        "arithmetic": {
+          "total": 378
+        }
+      }
+    },
+    "outOfLane": {
+      "topping": "cheese"
+    },
+    "escalate": "kar"
+  },
+  "health": {
+    "run": "node genome/health.mjs"
+  },
+  "tombstone": {
+    "apply": "node genome/tombstone.mjs apply",
+    "restore": "node genome/tombstone.mjs restore"
+  },
+  "provenance": {
+    "repo": "sjgant80-hub/zod",
+    "by": "Kar, for Simon Gant",
+    "born": "2026-12-26",
+    "grownFrom": "sjgant80-hub/house-standard"
+  }
+}

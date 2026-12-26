@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>zod</title>
+<meta name="description" content="A sovereign distributed mind you run on your own machines. Eight organs read your own files eight different ways; a ninth seat above them decides which one speaks, or that none should. Every answer quotes your file or honestly refuses, and carries a sealed receipt you can re-derive.">
+<meta name="theme-color" content="#02070c">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+/*HOUSE_CSS*/
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. Each lit face is one of this build's claims: cyan when it passed, red when it failed, gold while it is still being sealed."></canvas>
+  <div class="hero-shade"></div>
+  <div class="wrap">
+    <p class="eyebrow">AI Native Solutions · zod</p>
+    <h1>Ask your own files. <em>Get your own words back.</em></h1>
+    <p class="sub">Eight organs read your documents eight different ways. A ninth seat above them reads the field they are in and decides which one speaks — or that none should.</p>
+    <p class="sub">It seals the verdict, then goes back down to re-find the quote on your disk. No cloud, no key, no subscription.</p>
+    <div class="cta"><a class="btn primary" href="#use">Use it on your files →</a><a class="btn ghost" href="#result">See the numbers</a></div>
+  </div>
+  <p class="facet" id="facet" aria-live="polite">Sealing now.</p>
+</header>
+
+<!-- ══ THE PRODUCT. First screen, working, on the visitor's own files. ══ -->
+<section class="pad" id="use">
+  <div class="wrap">
+    <p class="kline reveal">Start here</p>
+    <h2 class="claim reveal">Load your folder. Ask. <b>Keep the receipt.</b></h2>
+    <p class="sub2 reveal">This runs in this tab, on this machine. Your files are read in your browser and never sent anywhere — there is nowhere to send them to.</p>
+
+    <div class="glass reveal" id="product" style="text-align:left">
+      <h3>1 · Your files</h3>
+      <p class="muted" id="loadHint">Choose a folder of documents — notes, transcripts, contracts, anything in plain text or markdown. Nothing leaves this tab.</p>
+      <div class="row">
+        <label class="btn primary" for="pick">Choose files</label>
+        <input id="pick" type="file" multiple accept=".txt,.md,.markdown,.text,.csv,.log,.json,.rst,.org" style="position:absolute;width:1px;height:1px;opacity:0;overflow:hidden">
+        <button id="demo" class="btn ghost" type="button">Or try three public-domain books</button>
+      </div>
+      <p class="out" id="loadOut" aria-live="polite">No files loaded.</p>
+
+      <div id="cubeBox" hidden>
+        <h3>2 · Your cube</h3>
+        <p class="muted">Eight organs, one at each corner. Each reads every document, through its own three axes, with its own slice emphasised. The ninth seat sits in the middle and holds no documents at all.</p>
+        <div id="cubeTable" class="stack"></div>
+      </div>
+
+      <div id="askBox" hidden>
+        <h3>3 · Ask it</h3>
+        <div class="row">
+          <input id="q" type="text" placeholder="What do your files say about…" style="flex:1;min-width:16rem;padding:.7rem .9rem;border-radius:.5rem;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04);color:inherit;font:inherit">
+          <button id="askBtn" class="btn primary" type="button">Ask</button>
+        </div>
+        <p class="out" id="askOut" aria-live="polite">Loaded and ready.</p>
+        <div id="answer" hidden></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ THE NUMBERS. They lead. ══ -->
+<section class="pad alt" id="result">
+  <div class="wrap">
+    <p class="kline reveal">The result</p>
+    <h2 class="claim reveal">One sealed run on sixty books it had never seen. <b>Every number re-derived here.</b></h2>
+    <div class="stats" id="receipts">Sealing now.</div>
+    <div class="stack reveal" id="headline">Sealing now.</div>
+    <details class="honest reveal"><summary>What each of those numbers means, and what caused the reds</summary><div class="in"><div class="stack" id="headlineWhy">Sealing now.</div></div></details>
+  </div>
+</section>
+
+<!-- ══ THE BARS, written first, reds kept. ══ -->
+<section class="pad" id="claims">
+  <div class="wrap">
+    <p class="kline reveal">The bars, written down first</p>
+    <h2 class="claim reveal">Eighteen pass marks, fixed <b>before the run.</b></h2>
+    <p class="sub2 reveal">Three were missed. They are on this page, in red, with the cause of each named — a red that names its own fault line is the output of a round and is worth more than a flattering number.</p>
+    <div class="stack reveal" id="claimStack">Sealing now.</div>
+    <details class="honest reveal"><summary>The eighteen bars, word for word</summary><div class="in"><div class="stack" id="barText">Sealing now.</div></div></details>
+  </div>
+</section>
+
+<!-- ══ HOW IT WORKS — traced from a real run. ══ -->
+<section class="pad alt" id="how">
+  <div class="wrap">
+    <p class="kline reveal">How it works</p>
+    <h2 class="claim reveal">Eight readers, <b>one silent witness,</b> and a circuit that comes back down.</h2>
+    <div class="reveal" id="diagram"></div>
+    <details class="honest reveal"><summary>One real turn, step by step, traced from the recorded run</summary><div class="in"><div class="stack" id="turnTrace">Sealing now.</div></div></details>
+  </div>
+</section>
+
+<!-- ══ JUDGE IT YOURSELF ══ -->
+<section class="pad proof" id="glass">
+  <div class="wrap">
+    <h2 class="hl reveal"><span class="a">Don't trust us.</span><br><span class="b">Judge it again.</span></h2>
+    <p class="sub2 reveal">Your browser holds the recorded run and the same gated kernel that produced it, and rules on all eighteen bars here, now.</p>
+    <div class="glass reveal" style="text-align:left">
+      <h3>Judge the run in this tab</h3>
+      <div class="row"><button id="rejudge" class="btn primary" type="button">Judge it again</button><button id="reseam" class="btn ghost" type="button">Make the algebra refuse</button></div>
+      <p class="out" id="rejudgeOut" aria-live="polite">Press a button.</p>
+    </div>
+    <details class="honest reveal"><summary>What this does — and does not — claim</summary><div class="in">
+      <p><b>One sealed run is one sealed run.</b> Sixty public-domain books, 240 questions, one corpus. It says nothing about your files until you load them above.</p>
+      <p><b>Three bars were missed.</b> The +1 is ahead of the show of hands by one question of 160, which is not significant; it costs 18% of one organ's inference, not the 5% the seal asked for; and the organs disagreed about the passage on only 11 of 160 questions, which is why the first number is small. All three are on this page in red.</p>
+      <p><b>A claim with no run behind it says "sealing now"</b> and is neither passed nor failed. PENDING is a verdict here, not a gap.</p>
+      <p><b>The test was re-sealed twice.</b> Both earlier seals and both earlier results are kept in the repository, with the reason for each, in <code>data/SEAL-HISTORY.md</code>.</p></div></details>
+  </div>
+</section>
+
+<!-- ══ THE BLUEPRINT, ADOPTION, BROCHURE, WHITE PAPER ══ -->
+<section class="pad" id="blueprint">
+  <div class="wrap">
+    <p class="kline reveal">The blueprint</p>
+    <h2 class="claim reveal">Organ by organ, <b>and what each one is for.</b></h2>
+    <details class="honest reveal" open><summary>Organ by organ</summary><div class="in"><div class="stack" id="organStack">Sealing now.</div></div></details>
+
+    <details class="honest reveal" id="about"><summary>What this is built with, and who made what</summary><div class="in">
+      <p><b>Powered by the Konomi architecture, created by Thomas Frumkin.</b></p>
+      <p><b>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</b></p>
+      <p>zod is this estate's own build. The body it stands in is Thomas Frumkin's Konomi architecture: eight vertices and a silent centre, neighbour by one bit flip, dimension-ordered routing, three rounds to sync, a vertex that is itself a cube, and the ladder 9 → 72 → 648 → 5,832. The ninth seat was left for an observer by that architecture and this build fills it.</p>
+      <p>The mathematics of how a watcher reads a field and when it should act is drawn on and credited in full where it is used:</p>
+      <ul>
+        <li>Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "The Laws of Entropy-Time: Rewriting Thermodynamics with the Guided Entropy Principle," February 2026 — the core form ΔS = D·C·R·(1 + αE − β‖∇S‖), which the ninth seat reads on the cube's own twelve edges.</li>
+        <li>Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "GEP Plasma Architecture," March 2026 — the coasting rule: stay transparent while the system self-organises, intervene only on a steepening gradient.</li>
+        <li>Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "From GEP Stabilization to Dual-Map Ethical Reasoning," Derivation v0.2 — the parallel negative map and its non-compensating aggregator.</li>
+        <li>Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "GEP-Based Security: Behavioral Entropy Signatures for Cybersecurity and DevOps," 2025 — behaviour authoritative over identity.</li>
+        <li>Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "Dream State Architecture," 2025 — the two-phase night and its wake-state review.</li>
+        <li>Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "Entropy-Address Equivalence as a Candidate Bridge to Spacetime Geometry," September 2026, §6 and §12 — the honesty line this build is held to: no metric is chosen because it makes a desired result appear, and no preferred geometry is inserted before the bridge earns it.</li>
+      </ul>
+      <p>Neither body of work is co-author of zod, and zod is not an implementation of either. The right description is: the estate's organism, standing in Thomas Frumkin's architecture, drawing on Gary W. Floyd's GEP and DSI.</p>
+      <p>Built from the estate's own gated organs, reused byte for byte and not rewritten: <code>the-weave</code> (grounded recall), <code>fifth-number</code> (the sedenion abstain seam), <code>femto-cube</code> (the entropy baseline), <code>konomi-mesh</code> (the question generator), <code>sentinel</code> (behavioural entropy), <code>dream-gate</code> (wake-state review), <code>dsi-bridge</code> (the crossing record), <code>LIGHT</code> (the codec), <code>house-standard</code> (this page).</p>
+    </div></details>
+
+    <details class="honest reveal" id="adoption"><summary>Putting it to work in a business</summary><div class="in">
+      <p><b>What it does for you.</b> Your own documents become answerable without any of them leaving your building. Every answer is a quotation from a named file at a named offset, with a receipt that re-derives — so an answer can be checked by someone who does not trust the machine, which is the thing a generative assistant cannot give you.</p>
+      <p><b>For the chief executive.</b> The knowledge in your files stops being a search problem. Nothing is rented: the thing runs on hardware you already own and keeps running if every supplier you have goes dark.</p>
+      <p><b>For the finance director.</b> There is no per-seat licence and no inference bill, because there is no inference — the organs are extractive and the ninth seat is 378 arithmetic operations a question. The cost is the electricity of machines you already run.</p>
+      <p><b>For the operations director.</b> It installs as one repository and nine processes. A spare desktop or an old laptop is a vertex; add one and the cube re-forms. There is no central authority to be a single point of failure — the ninth seat holds no documents and can be restarted at will.</p>
+      <p><b>For the technology and security directors.</b> No egress: the corpus is read off local disk by local processes over local sockets. The immune layer judges behaviour, not credentials — a valid key whose behaviour deviates from the organism's own signature is stopped, and there is no credential parameter in the admission decision to argue with. Dreams are quarantined and structurally cannot reach an answer. Every verdict is content-hashed and an edited claim is refused by its own hash.</p>
+      <p><b>For the teams.</b> Load a folder, ask a question, get a quotation or an honest refusal. A refusal is a real answer here and it is the most useful thing a system like this can say.</p>
+      <p><b>Rolling it out.</b> Start with one folder on one laptop. Add a second machine by changing one line in the host map and running one command on it. Nothing else changes: the protocol is the same whether the eight sit on one machine or eight.</p>
+      <p><b>What it does not do.</b> It does not generate text. It quotes your files or it refuses. If you want prose written for you, this is not that — and it is why its answers can be checked.</p>
+    </div></details>
+
+    <details class="honest reveal" id="paper"><summary>The method, in full</summary><div class="in" id="paperBody">Sealing now.</div></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap frow">
+    <div><div class="brand">zod</div><div class="fnote">Built by Kar · MIT licence (holder Simon Gant) · supplied by <a href="https://www.ai-nativesolutions.com">AI Native Solutions</a><br>Powered by the Konomi architecture, created by Thomas Frumkin.<br>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</div></div>
+    <div class="taglist"><span>›</span> Your files. Your machines. Your answer.<br><span>›</span> Quoted, or honestly refused.<br><span>›</span> Every verdict re-derivable.</div>
+  </div>
+</footer>
+<script type="module">
+/*KERNELS*/
+
+/*APP*/
+</script>
+</body>
+</html>

@@ -1,0 +1,603 @@
+{
+  "ran": "2026-12-26T08:02:57.755Z",
+  "lan": "192.168.0.4",
+  "routed": true,
+  "corpus": "C:\\Users\\sjgan\\zod\\data\\demo-corpus",
+  "routing": [
+    {
+      "to": "001",
+      "distance": 1,
+      "arrived": true,
+      "hops": 1,
+      "relay": "000->001",
+      "pid": 33552
+    },
+    {
+      "to": "011",
+      "distance": 2,
+      "arrived": true,
+      "hops": 2,
+      "relay": "001->011 000->001",
+      "pid": 14496
+    },
+    {
+      "to": "111",
+      "distance": 3,
+      "arrived": true,
+      "hops": 3,
+      "relay": "011->111 001->011 000->001",
+      "pid": 29852
+    }
+  ],
+  "overBudgetRefused": true,
+  "pids": [
+    24240,
+    33552,
+    16884,
+    14496,
+    22060,
+    8120,
+    31808,
+    29852,
+    452
+  ],
+  "distinctPids": 9,
+  "hello": [
+    {
+      "ok": true,
+      "at": 0,
+      "addr": "000",
+      "label": "000 lexical/local/literal",
+      "pid": 24240,
+      "docs": 0,
+      "passages": 49158,
+      "axes": {
+        "form": "lexical",
+        "scope": "local",
+        "coding": "literal"
+      }
+    },
+    {
+      "ok": true,
+      "at": 1,
+      "addr": "001",
+      "label": "001 structural/local/literal",
+      "pid": 33552,
+      "docs": 1,
+      "passages": 49158,
+      "axes": {
+        "form": "structural",
+        "scope": "local",
+        "coding": "literal"
+      }
+    },
+    {
+      "ok": true,
+      "at": 2,
+      "addr": "010",
+      "label": "010 lexical/global/literal",
+      "pid": 16884,
+      "docs": 1,
+      "passages": 9536,
+      "axes": {
+        "form": "lexical",
+        "scope": "global",
+        "coding": "literal"
+      }
+    },
+    {
+      "ok": true,
+      "at": 3,
+      "addr": "011",
+      "label": "011 structural/global/literal",
+      "pid": 14496,
+      "docs": 3,
+      "passages": 9536,
+      "axes": {
+        "form": "structural",
+        "scope": "global",
+        "coding": "literal"
+      }
+    },
+    {
+      "ok": true,
+      "at": 4,
+      "addr": "100",
+      "label": "100 lexical/local/compressed",
+      "pid": 22060,
+      "docs": 2,
+      "passages": 49158,
+      "axes": {
+        "form": "lexical",
+        "scope": "local",
+        "coding": "compressed"
+      }
+    },
+    {
+      "ok": true,
+      "at": 5,
+      "addr": "101",
+      "label": "101 structural/local/compressed",
+      "pid": 8120,
+      "docs": 0,
+      "passages": 49158,
+      "axes": {
+        "form": "structural",
+        "scope": "local",
+        "coding": "compressed"
+      }
+    },
+    {
+      "ok": true,
+      "at": 6,
+      "addr": "110",
+      "label": "110 lexical/global/compressed",
+      "pid": 31808,
+      "docs": 1,
+      "passages": 9536,
+      "axes": {
+        "form": "lexical",
+        "scope": "global",
+        "coding": "compressed"
+      }
+    },
+    {
+      "ok": true,
+      "at": 7,
+      "addr": "111",
+      "label": "111 structural/global/compressed",
+      "pid": 29852,
+      "docs": 4,
+      "passages": 9536,
+      "axes": {
+        "form": "structural",
+        "scope": "global",
+        "coding": "compressed"
+      }
+    }
+  ],
+  "centre": {
+    "ok": true,
+    "seat": "centre",
+    "pid": 452,
+    "corpus": "200404be531e5787f27f655f69b8a1ce4370d7dd1139185632b385bff0b1246f",
+    "docs": 12,
+    "routed": true
+  },
+  "receipts": [
+    {
+      "format": "zod-receipt/1",
+      "question": "what did the keeper of the house say about the letter",
+      "verdict": "null",
+      "organ": {
+        "at": -1,
+        "label": ""
+      },
+      "mode": "coast",
+      "answer": {
+        "quote": "",
+        "source": "",
+        "doc": "",
+        "at": -1
+      },
+      "field": {
+        "D": 0.016606,
+        "C": 0.643771,
+        "R": 1,
+        "E": 0.989524,
+        "grad": 0.012251,
+        "dS": 0.021138,
+        "byAxis": [
+          0.011495,
+          0.013509,
+          0.011646
+        ],
+        "z": [
+          -0.131062,
+          -0.130591,
+          -0.131228,
+          -0.129674,
+          -0.130463,
+          -0.131672,
+          -0.129533,
+          -0.118078
+        ]
+      },
+      "conscience": {
+        "ruling": "block",
+        "at": "harm",
+        "severity": 1,
+        "support": 1,
+        "resolve": "",
+        "positive": 0
+      },
+      "ground": {
+        "closed": true,
+        "why": "nothing was claimed"
+      },
+      "corpus": "200404be531e5787f27f655f69b8a1ce4370d7dd1139185632b385bff0b1246f",
+      "record": {
+        "claim": {
+          "s": "what did the keeper of the house say about the letter",
+          "p": "is not answered (null)",
+          "o": "no organ should speak"
+        },
+        "provenance": "the cube returned no organ",
+        "check_method": "zod 8+1 · organ -1 · mode coast · grad 0.012251 · corpus 200404be531e5787",
+        "status": "outstanding",
+        "confidence": 0,
+        "sha256": "3d949fe9db1fd4c9704ce40a0230c771622a6d4dd8b23bc0eea7301db8d2dba7"
+      },
+      "says": "I don't have that in my memory.",
+      "wire": {
+        "pids": [
+          24240,
+          33552,
+          16884,
+          14496,
+          22060,
+          8120,
+          31808,
+          29852
+        ],
+        "down": 0,
+        "routed": true,
+        "hops": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3
+        ],
+        "relay": [
+          "",
+          "000->001",
+          "000->010",
+          "001->011 000->001",
+          "000->100",
+          "001->101 000->001",
+          "010->110 000->010",
+          "011->111 001->011 000->001"
+        ],
+        "centrePid": 452
+      }
+    },
+    {
+      "format": "zod-receipt/1",
+      "question": "the ship came into the harbour at dawn",
+      "verdict": "null",
+      "organ": {
+        "at": -1,
+        "label": ""
+      },
+      "mode": "coast",
+      "answer": {
+        "quote": "",
+        "source": "",
+        "doc": "",
+        "at": -1
+      },
+      "field": {
+        "D": 0.040504,
+        "C": 0.7657,
+        "R": 1,
+        "E": 0.990142,
+        "grad": 0.029787,
+        "dS": 0.060799,
+        "byAxis": [
+          0.027535,
+          0.032001,
+          0.029656
+        ],
+        "z": [
+          -0.046134,
+          -0.04665,
+          -0.045602,
+          -0.04508,
+          -0.046349,
+          -0.046589,
+          -0.042644,
+          -0.015162
+        ]
+      },
+      "conscience": {
+        "ruling": "block",
+        "at": "harm",
+        "severity": 1,
+        "support": 1,
+        "resolve": "",
+        "positive": 0
+      },
+      "ground": {
+        "closed": true,
+        "why": "nothing was claimed"
+      },
+      "corpus": "200404be531e5787f27f655f69b8a1ce4370d7dd1139185632b385bff0b1246f",
+      "record": {
+        "claim": {
+          "s": "the ship came into the harbour at dawn",
+          "p": "is not answered (null)",
+          "o": "no organ should speak"
+        },
+        "provenance": "the cube returned no organ",
+        "check_method": "zod 8+1 · organ -1 · mode coast · grad 0.029787 · corpus 200404be531e5787",
+        "status": "outstanding",
+        "confidence": 0,
+        "sha256": "566162f8ef162b8134793714b631ce7d97f9850757af60dee10390d1782f67c9"
+      },
+      "says": "I don't have that in my memory.",
+      "wire": {
+        "pids": [
+          24240,
+          33552,
+          16884,
+          14496,
+          22060,
+          8120,
+          31808,
+          29852
+        ],
+        "down": 0,
+        "routed": true,
+        "hops": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3
+        ],
+        "relay": [
+          "",
+          "000->001",
+          "000->010",
+          "001->011 000->001",
+          "000->100",
+          "001->101 000->001",
+          "010->110 000->010",
+          "011->111 001->011 000->001"
+        ],
+        "centrePid": 452
+      }
+    },
+    {
+      "format": "zod-receipt/1",
+      "question": "zarf quillon vimineous psithurism nyctinasty",
+      "verdict": "null",
+      "organ": {
+        "at": -1,
+        "label": ""
+      },
+      "mode": "coast",
+      "answer": {
+        "quote": "",
+        "source": "",
+        "doc": "",
+        "at": -1
+      },
+      "field": {
+        "D": 0,
+        "C": 0,
+        "R": 0,
+        "E": 0,
+        "grad": 0,
+        "dS": 0,
+        "byAxis": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0.003514,
+          0.003328,
+          0.003425,
+          0.001827,
+          0.003081,
+          0.004254,
+          0.000631,
+          -0.020761
+        ]
+      },
+      "conscience": {
+        "ruling": "block",
+        "at": "harm",
+        "severity": 1,
+        "support": 1,
+        "resolve": "",
+        "positive": 0
+      },
+      "ground": {
+        "closed": true,
+        "why": "nothing was claimed"
+      },
+      "corpus": "200404be531e5787f27f655f69b8a1ce4370d7dd1139185632b385bff0b1246f",
+      "record": {
+        "claim": {
+          "s": "zarf quillon vimineous psithurism nyctinasty",
+          "p": "is not answered (null)",
+          "o": "no organ should speak"
+        },
+        "provenance": "the cube returned no organ",
+        "check_method": "zod 8+1 · organ -1 · mode coast · grad 0 · corpus 200404be531e5787",
+        "status": "outstanding",
+        "confidence": 0,
+        "sha256": "4b6c893426892a07b34b44b307223af5accc235860d6b6e01df7972b752e8c48"
+      },
+      "says": "I don't have that in my memory.",
+      "wire": {
+        "pids": [
+          24240,
+          33552,
+          16884,
+          14496,
+          22060,
+          8120,
+          31808,
+          29852
+        ],
+        "down": 0,
+        "routed": true,
+        "hops": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3
+        ],
+        "relay": [
+          "",
+          "000->001",
+          "000->010",
+          "001->011 000->001",
+          "000->100",
+          "001->101 000->001",
+          "010->110 000->010",
+          "011->111 001->011 000->001"
+        ],
+        "centrePid": 452
+      }
+    }
+  ],
+  "vertexStats": [
+    {
+      "ok": true,
+      "at": 0,
+      "pid": 24240,
+      "served": 3,
+      "forwarded": 25,
+      "passages": 49158,
+      "docs": 0
+    },
+    {
+      "ok": true,
+      "at": 1,
+      "pid": 33552,
+      "served": 4,
+      "forwarded": 11,
+      "passages": 49158,
+      "docs": 1
+    },
+    {
+      "ok": true,
+      "at": 2,
+      "pid": 16884,
+      "served": 3,
+      "forwarded": 3,
+      "passages": 9536,
+      "docs": 1
+    },
+    {
+      "ok": true,
+      "at": 3,
+      "pid": 14496,
+      "served": 4,
+      "forwarded": 4,
+      "passages": 9536,
+      "docs": 3
+    },
+    {
+      "ok": true,
+      "at": 4,
+      "pid": 22060,
+      "served": 3,
+      "forwarded": 0,
+      "passages": 49158,
+      "docs": 2
+    },
+    {
+      "ok": true,
+      "at": 5,
+      "pid": 8120,
+      "served": 3,
+      "forwarded": 0,
+      "passages": 49158,
+      "docs": 0
+    },
+    {
+      "ok": true,
+      "at": 6,
+      "pid": 31808,
+      "served": 3,
+      "forwarded": 0,
+      "passages": 9536,
+      "docs": 1
+    },
+    {
+      "ok": true,
+      "at": 7,
+      "pid": 29852,
+      "served": 4,
+      "forwarded": 0,
+      "passages": 9536,
+      "docs": 4
+    }
+  ],
+  "centreStats": {
+    "ok": true,
+    "seat": "centre",
+    "pid": 452,
+    "asked": 3,
+    "watcher": {
+      "base": [
+        {
+          "n": 7,
+          "mean": 0.7139126641522255,
+          "v": 0.0838688114160527
+        },
+        {
+          "n": 7,
+          "mean": 0.7138186626060105,
+          "v": 0.08381536796470476
+        },
+        {
+          "n": 7,
+          "mean": 0.7138680046874999,
+          "v": 0.08384347332000172
+        },
+        {
+          "n": 7,
+          "mean": 0.7130610838567086,
+          "v": 0.08338562066174325
+        },
+        {
+          "n": 7,
+          "mean": 0.7136945178322,
+          "v": 0.08374471255369025
+        },
+        {
+          "n": 7,
+          "mean": 0.7142857142857143,
+          "v": 0.08408163265306123
+        },
+        {
+          "n": 7,
+          "mean": 0.7124553373272706,
+          "v": 0.0830453978617159
+        },
+        {
+          "n": 7,
+          "mean": 0.7013672454492935,
+          "v": 0.07721279611556832
+        }
+      ],
+      "seen": 3,
+      "acted": 0,
+      "coasted": 3,
+      "grounded": 3,
+      "open": 0
+    },
+    "pride": {
+      "pride": false,
+      "closedShare": 1,
+      "n": 3
+    }
+  }
+}

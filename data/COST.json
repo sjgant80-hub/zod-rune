@@ -1,0 +1,30 @@
+{
+  "measured": "warm, each on its own, no interleaving",
+  "questions": 60,
+  "organMs": [
+    6.883439999999999,
+    0.28421111111111114,
+    0.22521666666666668,
+    0.23431055555555555,
+    0.3324677777777778,
+    0.8141622222222223,
+    0.2579844444444444,
+    0.26061555555555554
+  ],
+  "medianOrganMs": 0.27241333333333334,
+  "cheapestOrganMs": 0.22521666666666668,
+  "plusOneMs": 0.04752153333333334,
+  "shareOfMedianPct": 17.444642944545055,
+  "shareOfCheapestPct": 21.100362613779325,
+  "shareOfAllEightPct": 0.511401690806743,
+  "arithmetic": {
+    "edgeDifferences": 12,
+    "fieldScalars": 40,
+    "surfaceTerms": 6,
+    "projector": 256,
+    "selectScores": 40,
+    "baselines": 24,
+    "total": 378
+  },
+  "readerSetupOnceMs": null
+}

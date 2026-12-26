@@ -1,0 +1,7142 @@
+{
+  "seal": "4b664800e75db6ba049b4b94960278d3545b8d7c800ba759f069552a603230d1",
+  "disagreement": {
+    "answerable": 160,
+    "twoOrMoreAble": 93,
+    "agree": 86,
+    "disagree": 7
+  },
+  "supersedes": {
+    "seal": "894bed277f735bd8bd08d8a0a6afb75664d04015ba22606c23f8df6984adfb77",
+    "why": "the +1 had a choice on 1 question of 240: disjoint slices left at most one able organ per question, and four structural organs indexed adjacent pairs only and so could answer no bag-of-words cue. Both faults were read off the organs own behaviour, not off an arm comparison. See data/SEAL-HISTORY.md.",
+    "priorResult": "data/RESULT-seal2-tie.json",
+    "priorVerdict": "tie-red"
+  },
+  "ran": "2026-12-26T07:58:33.194Z",
+  "questions": 240,
+  "passagePool": 12056,
+  "body": {
+    "diameter": 3,
+    "syncsInThree": true,
+    "syncsInTwo": false,
+    "vertices": 8,
+    "labels": [
+      "000 lexical/local/literal",
+      "001 structural/local/literal",
+      "010 lexical/global/literal",
+      "011 structural/global/literal",
+      "100 lexical/local/compressed",
+      "101 structural/local/compressed",
+      "110 lexical/global/compressed",
+      "111 structural/global/compressed"
+    ]
+  },
+  "slices": [
+    {
+      "vertex": 0,
+      "docs": 5,
+      "bytes": 950713
+    },
+    {
+      "vertex": 1,
+      "docs": 8,
+      "bytes": 2118164
+    },
+    {
+      "vertex": 2,
+      "docs": 8,
+      "bytes": 2163362
+    },
+    {
+      "vertex": 3,
+      "docs": 11,
+      "bytes": 4053726
+    },
+    {
+      "vertex": 4,
+      "docs": 9,
+      "bytes": 1956063
+    },
+    {
+      "vertex": 5,
+      "docs": 4,
+      "bytes": 1252303
+    },
+    {
+      "vertex": 6,
+      "docs": 6,
+      "bytes": 1800118
+    },
+    {
+      "vertex": 7,
+      "docs": 9,
+      "bytes": 2566069
+    }
+  ],
+  "organPassages": [
+    388534,
+    388534,
+    50757,
+    50757,
+    388534,
+    388534,
+    50757,
+    50757
+  ],
+  "answerable": {
+    "organism": {
+      "n": 160,
+      "right": 107,
+      "pct": 66.875
+    },
+    "vote": {
+      "n": 160,
+      "right": 107,
+      "pct": 66.875
+    },
+    "best": {
+      "n": 160,
+      "right": 107,
+      "pct": 66.875
+    }
+  },
+  "mustRefuse": {
+    "organism": {
+      "n": 80,
+      "right": 80,
+      "pct": 100
+    },
+    "vote": {
+      "n": 80,
+      "right": 80,
+      "pct": 100
+    },
+    "best": {
+      "n": 80,
+      "right": 80,
+      "pct": 100
+    }
+  },
+  "mcnemar": {
+    "organismOnly": 0,
+    "voteOnly": 0,
+    "p": 1,
+    "margin": 0
+  },
+  "cost": {
+    "readerSetupMs": 21.0857,
+    "fieldMsTotal": 33.68549999999998,
+    "fieldUsPerRead": 140.35624999999993,
+    "organMs": [
+      49.948199999999964,
+      51.87199999999999,
+      46.49650000000001,
+      47.877799999999965,
+      360643.4114999999,
+      20520.1921,
+      44.81600000000002,
+      59.336099999999995
+    ],
+    "medianOrganMs": 50.91009999999998,
+    "allOrgansMs": 381463.95019999985,
+    "shareOfMedianOrganPct": 66.16663491134372,
+    "shareOfAllEightPct": 0.008830585428148276,
+    "voteShareOfMedianOrganPct": 8.91905535443852
+  },
+  "modes": {
+    "coasted": 237,
+    "acted": 3
+  },
+  "nulls": {
+    "byCoverage": 127,
+    "bySeam": 0
+  },
+  "prereg": {
+    "prediction": "[0.568, 0.668]",
+    "bestThresholds": [
+      0,
+      0.02,
+      0.04,
+      0.06,
+      0.08,
+      0.1,
+      0.12,
+      0.14,
+      0.16,
+      0.18,
+      0.2,
+      0.22,
+      0.24,
+      0.26,
+      0.28,
+      0.3,
+      0.32,
+      0.34,
+      0.36,
+      0.38,
+      0.4,
+      0.42,
+      0.44,
+      0.46,
+      0.48,
+      0.5,
+      0.52,
+      0.54,
+      0.56,
+      0.58,
+      0.6,
+      0.62,
+      0.64,
+      0.66,
+      0.68,
+      0.7,
+      0.72,
+      0.74,
+      0.76,
+      0.78,
+      0.8,
+      0.82,
+      0.84,
+      0.86,
+      0.88,
+      0.9,
+      0.92,
+      0.94,
+      0.96,
+      0.98,
+      1
+    ],
+    "bestRight": 107,
+    "flat": true,
+    "holds": null,
+    "sweep": [
+      {
+        "t": 0,
+        "right": 107
+      },
+      {
+        "t": 0.02,
+        "right": 107
+      },
+      {
+        "t": 0.04,
+        "right": 107
+      },
+      {
+        "t": 0.06,
+        "right": 107
+      },
+      {
+        "t": 0.08,
+        "right": 107
+      },
+      {
+        "t": 0.1,
+        "right": 107
+      },
+      {
+        "t": 0.12,
+        "right": 107
+      },
+      {
+        "t": 0.14,
+        "right": 107
+      },
+      {
+        "t": 0.16,
+        "right": 107
+      },
+      {
+        "t": 0.18,
+        "right": 107
+      },
+      {
+        "t": 0.2,
+        "right": 107
+      },
+      {
+        "t": 0.22,
+        "right": 107
+      },
+      {
+        "t": 0.24,
+        "right": 107
+      },
+      {
+        "t": 0.26,
+        "right": 107
+      },
+      {
+        "t": 0.28,
+        "right": 107
+      },
+      {
+        "t": 0.3,
+        "right": 107
+      },
+      {
+        "t": 0.32,
+        "right": 107
+      },
+      {
+        "t": 0.34,
+        "right": 107
+      },
+      {
+        "t": 0.36,
+        "right": 107
+      },
+      {
+        "t": 0.38,
+        "right": 107
+      },
+      {
+        "t": 0.4,
+        "right": 107
+      },
+      {
+        "t": 0.42,
+        "right": 107
+      },
+      {
+        "t": 0.44,
+        "right": 107
+      },
+      {
+        "t": 0.46,
+        "right": 107
+      },
+      {
+        "t": 0.48,
+        "right": 107
+      },
+      {
+        "t": 0.5,
+        "right": 107
+      },
+      {
+        "t": 0.52,
+        "right": 107
+      },
+      {
+        "t": 0.54,
+        "right": 107
+      },
+      {
+        "t": 0.56,
+        "right": 107
+      },
+      {
+        "t": 0.58,
+        "right": 107
+      },
+      {
+        "t": 0.6,
+        "right": 107
+      },
+      {
+        "t": 0.62,
+        "right": 107
+      },
+      {
+        "t": 0.64,
+        "right": 107
+      },
+      {
+        "t": 0.66,
+        "right": 107
+      },
+      {
+        "t": 0.68,
+        "right": 107
+      },
+      {
+        "t": 0.7,
+        "right": 107
+      },
+      {
+        "t": 0.72,
+        "right": 107
+      },
+      {
+        "t": 0.74,
+        "right": 107
+      },
+      {
+        "t": 0.76,
+        "right": 107
+      },
+      {
+        "t": 0.78,
+        "right": 107
+      },
+      {
+        "t": 0.8,
+        "right": 107
+      },
+      {
+        "t": 0.82,
+        "right": 107
+      },
+      {
+        "t": 0.84,
+        "right": 107
+      },
+      {
+        "t": 0.86,
+        "right": 107
+      },
+      {
+        "t": 0.88,
+        "right": 107
+      },
+      {
+        "t": 0.9,
+        "right": 107
+      },
+      {
+        "t": 0.92,
+        "right": 107
+      },
+      {
+        "t": 0.94,
+        "right": 107
+      },
+      {
+        "t": 0.96,
+        "right": 107
+      },
+      {
+        "t": 0.98,
+        "right": 107
+      },
+      {
+        "t": 1,
+        "right": 107
+      }
+    ]
+  },
+  "verdict": "tie-red",
+  "rows": [
+    {
+      "i": 0,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg1237.txt",
+      "wantRange": [
+        72193,
+        72916
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1237.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1237.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1237.txt"
+      },
+      "grad": 0.076139
+    },
+    {
+      "i": 1,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg1237.txt",
+      "wantRange": [
+        72193,
+        72916
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1237.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1237.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1237.txt"
+      },
+      "grad": 0.021425
+    },
+    {
+      "i": 2,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg1237.txt",
+      "wantRange": [
+        72193,
+        72916
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.035019
+    },
+    {
+      "i": 3,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg1237.txt",
+      "wantRange": [
+        72193,
+        72916
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.003906
+    },
+    {
+      "i": 4,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg3309.txt",
+      "wantRange": [
+        51814,
+        52273
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3309.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "grad": 0.130152
+    },
+    {
+      "i": 5,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg3309.txt",
+      "wantRange": [
+        51814,
+        52273
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3309.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "grad": 0.030538
+    },
+    {
+      "i": 6,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg3309.txt",
+      "wantRange": [
+        51814,
+        52273
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3309.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "grad": 0.030226
+    },
+    {
+      "i": 7,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg3309.txt",
+      "wantRange": [
+        51814,
+        52273
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3309.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 0,
+        "doc": "pg3309.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 0,
+        "doc": "pg3309.txt"
+      },
+      "grad": 0.010373
+    },
+    {
+      "i": 8,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2125.txt",
+      "wantRange": [
+        817117,
+        818616
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2125.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2125.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2125.txt"
+      },
+      "grad": 0.018591
+    },
+    {
+      "i": 9,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2125.txt",
+      "wantRange": [
+        817117,
+        818616
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2125.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 6,
+        "doc": "pg2125.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 6,
+        "doc": "pg2125.txt"
+      },
+      "grad": 0.020348
+    },
+    {
+      "i": 10,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2125.txt",
+      "wantRange": [
+        817117,
+        818616
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.041319
+    },
+    {
+      "i": 11,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2125.txt",
+      "wantRange": [
+        817117,
+        818616
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.004784
+    },
+    {
+      "i": 12,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg3309.txt",
+      "wantRange": [
+        574288,
+        574906
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3309.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "grad": 0.034206
+    },
+    {
+      "i": 13,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg3309.txt",
+      "wantRange": [
+        574288,
+        574906
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3309.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "grad": 0.021004
+    },
+    {
+      "i": 14,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg3309.txt",
+      "wantRange": [
+        574288,
+        574906
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3309.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "grad": 0.015467
+    },
+    {
+      "i": 15,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg3309.txt",
+      "wantRange": [
+        574288,
+        574906
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.003707
+    },
+    {
+      "i": 16,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2976.txt",
+      "wantRange": [
+        117962,
+        118673
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2976.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2976.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2976.txt"
+      },
+      "grad": 0.025781
+    },
+    {
+      "i": 17,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2976.txt",
+      "wantRange": [
+        117962,
+        118673
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2976.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2976.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2976.txt"
+      },
+      "grad": 0.017521
+    },
+    {
+      "i": 18,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2976.txt",
+      "wantRange": [
+        117962,
+        118673
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.018171
+    },
+    {
+      "i": 19,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2976.txt",
+      "wantRange": [
+        117962,
+        118673
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 1,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2976.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 0,
+        "doc": "pg2976.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 0,
+        "doc": "pg2976.txt"
+      },
+      "grad": 0.051441
+    },
+    {
+      "i": 20,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg1200.txt",
+      "wantRange": [
+        1242913,
+        1244999
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1200.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1200.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1200.txt"
+      },
+      "grad": 0.116442
+    },
+    {
+      "i": 21,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg1200.txt",
+      "wantRange": [
+        1242913,
+        1244999
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.030753
+    },
+    {
+      "i": 22,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg1200.txt",
+      "wantRange": [
+        1242913,
+        1244999
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.069164
+    },
+    {
+      "i": 23,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg1200.txt",
+      "wantRange": [
+        1242913,
+        1244999
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.018066
+    },
+    {
+      "i": 24,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2199.txt",
+      "wantRange": [
+        825200,
+        825898
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2199.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "grad": 0.024858
+    },
+    {
+      "i": 25,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2199.txt",
+      "wantRange": [
+        825200,
+        825898
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2199.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "grad": 0.024547
+    },
+    {
+      "i": 26,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2199.txt",
+      "wantRange": [
+        825200,
+        825898
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2199.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "grad": 0.014067
+    },
+    {
+      "i": 27,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2199.txt",
+      "wantRange": [
+        825200,
+        825898
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.002387
+    },
+    {
+      "i": 28,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2828.txt",
+      "wantRange": [
+        144879,
+        145471
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2828.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2828.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2828.txt"
+      },
+      "grad": 0.054836
+    },
+    {
+      "i": 29,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2828.txt",
+      "wantRange": [
+        144879,
+        145471
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2828.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2828.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2828.txt"
+      },
+      "grad": 0.102122
+    },
+    {
+      "i": 30,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2828.txt",
+      "wantRange": [
+        144879,
+        145471
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 0,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2828.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 0,
+        "doc": "pg2828.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 0,
+        "doc": "pg2828.txt"
+      },
+      "grad": 0.023502
+    },
+    {
+      "i": 31,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2828.txt",
+      "wantRange": [
+        144879,
+        145471
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2828.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2828.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2828.txt"
+      },
+      "grad": 0.005844
+    },
+    {
+      "i": 32,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2162.txt",
+      "wantRange": [
+        288607,
+        289053
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2162.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2162.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2162.txt"
+      },
+      "grad": 0.050523
+    },
+    {
+      "i": 33,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2162.txt",
+      "wantRange": [
+        288607,
+        289053
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2162.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2162.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2162.txt"
+      },
+      "grad": 0.024322
+    },
+    {
+      "i": 34,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2162.txt",
+      "wantRange": [
+        288607,
+        289053
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2162.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2162.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2162.txt"
+      },
+      "grad": 0.016024
+    },
+    {
+      "i": 35,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2162.txt",
+      "wantRange": [
+        288607,
+        289053
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2162.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2162.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2162.txt"
+      },
+      "grad": 0.003881
+    },
+    {
+      "i": 36,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg3309.txt",
+      "wantRange": [
+        460199,
+        461348
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3309.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "grad": 0.167216
+    },
+    {
+      "i": 37,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg3309.txt",
+      "wantRange": [
+        460199,
+        461348
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "act",
+        "nul": false,
+        "why": "",
+        "doc": "pg3309.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "grad": 0.530178
+    },
+    {
+      "i": 38,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg3309.txt",
+      "wantRange": [
+        460199,
+        461348
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3309.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3309.txt"
+      },
+      "grad": 0.033155
+    },
+    {
+      "i": 39,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg3309.txt",
+      "wantRange": [
+        460199,
+        461348
+      ],
+      "organism": {
+        "ok": 0,
+        "at": 5,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2384.txt"
+      },
+      "vote": {
+        "ok": 0,
+        "at": 0,
+        "doc": "pg2384.txt"
+      },
+      "best": {
+        "ok": 0,
+        "at": 0,
+        "doc": "pg2384.txt"
+      },
+      "grad": 0.007006
+    },
+    {
+      "i": 40,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg1274.txt",
+      "wantRange": [
+        121709,
+        122640
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1274.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1274.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1274.txt"
+      },
+      "grad": 0.023745
+    },
+    {
+      "i": 41,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg1274.txt",
+      "wantRange": [
+        121709,
+        122640
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1274.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1274.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1274.txt"
+      },
+      "grad": 0.031717
+    },
+    {
+      "i": 42,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg1274.txt",
+      "wantRange": [
+        121709,
+        122640
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.019323
+    },
+    {
+      "i": 43,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg1274.txt",
+      "wantRange": [
+        121709,
+        122640
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.005665
+    },
+    {
+      "i": 44,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg1274.txt",
+      "wantRange": [
+        223278,
+        224759
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1274.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1274.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1274.txt"
+      },
+      "grad": 0.006531
+    },
+    {
+      "i": 45,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg1274.txt",
+      "wantRange": [
+        223278,
+        224759
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.013522
+    },
+    {
+      "i": 46,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg1274.txt",
+      "wantRange": [
+        223278,
+        224759
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.01255
+    },
+    {
+      "i": 47,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg1274.txt",
+      "wantRange": [
+        223278,
+        224759
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.007663
+    },
+    {
+      "i": 48,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg3457.txt",
+      "wantRange": [
+        53719,
+        54903
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3457.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3457.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3457.txt"
+      },
+      "grad": 0.06943
+    },
+    {
+      "i": 49,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg3457.txt",
+      "wantRange": [
+        53719,
+        54903
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3457.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 3,
+        "doc": "pg3457.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 3,
+        "doc": "pg3457.txt"
+      },
+      "grad": 0.029712
+    },
+    {
+      "i": 50,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg3457.txt",
+      "wantRange": [
+        53719,
+        54903
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.013745
+    },
+    {
+      "i": 51,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg3457.txt",
+      "wantRange": [
+        53719,
+        54903
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.021237
+    },
+    {
+      "i": 52,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2569.txt",
+      "wantRange": [
+        122780,
+        123276
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2569.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "grad": 0.051145
+    },
+    {
+      "i": 53,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2569.txt",
+      "wantRange": [
+        122780,
+        123276
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2569.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "grad": 0.02848
+    },
+    {
+      "i": 54,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2569.txt",
+      "wantRange": [
+        122780,
+        123276
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2569.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "grad": 0.015942
+    },
+    {
+      "i": 55,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2569.txt",
+      "wantRange": [
+        122780,
+        123276
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2569.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "grad": 0.011622
+    },
+    {
+      "i": 56,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2606.txt",
+      "wantRange": [
+        42417,
+        43578
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 7,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2606.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2606.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2606.txt"
+      },
+      "grad": 0.014525
+    },
+    {
+      "i": 57,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2606.txt",
+      "wantRange": [
+        42417,
+        43578
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.014885
+    },
+    {
+      "i": 58,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2606.txt",
+      "wantRange": [
+        42417,
+        43578
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.004135
+    },
+    {
+      "i": 59,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2606.txt",
+      "wantRange": [
+        42417,
+        43578
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.002085
+    },
+    {
+      "i": 60,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2569.txt",
+      "wantRange": [
+        507329,
+        507894
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2569.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "grad": 0.023847
+    },
+    {
+      "i": 61,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2569.txt",
+      "wantRange": [
+        507329,
+        507894
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2569.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "grad": 0.011566
+    },
+    {
+      "i": 62,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2569.txt",
+      "wantRange": [
+        507329,
+        507894
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2569.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "grad": 0.02731
+    },
+    {
+      "i": 63,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2569.txt",
+      "wantRange": [
+        507329,
+        507894
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.001707
+    },
+    {
+      "i": 64,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg1718.txt",
+      "wantRange": [
+        27106,
+        30054
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1718.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1718.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1718.txt"
+      },
+      "grad": 0.012807
+    },
+    {
+      "i": 65,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg1718.txt",
+      "wantRange": [
+        27106,
+        30054
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.046721
+    },
+    {
+      "i": 66,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg1718.txt",
+      "wantRange": [
+        27106,
+        30054
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.062071
+    },
+    {
+      "i": 67,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg1718.txt",
+      "wantRange": [
+        27106,
+        30054
+      ],
+      "organism": {
+        "ok": 0,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2976.txt"
+      },
+      "vote": {
+        "ok": 0,
+        "at": 3,
+        "doc": "pg2976.txt"
+      },
+      "best": {
+        "ok": 0,
+        "at": 3,
+        "doc": "pg2976.txt"
+      },
+      "grad": 0.022795
+    },
+    {
+      "i": 68,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2125.txt",
+      "wantRange": [
+        608583,
+        609349
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2125.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2125.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2125.txt"
+      },
+      "grad": 0.020331
+    },
+    {
+      "i": 69,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2125.txt",
+      "wantRange": [
+        608583,
+        609349
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2125.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2125.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2125.txt"
+      },
+      "grad": 0.00439
+    },
+    {
+      "i": 70,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2125.txt",
+      "wantRange": [
+        608583,
+        609349
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2125.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 6,
+        "doc": "pg2125.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 6,
+        "doc": "pg2125.txt"
+      },
+      "grad": 0.004708
+    },
+    {
+      "i": 71,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2125.txt",
+      "wantRange": [
+        608583,
+        609349
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.062846
+    },
+    {
+      "i": 72,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg1200.txt",
+      "wantRange": [
+        1259752,
+        1260598
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "act",
+        "nul": false,
+        "why": "",
+        "doc": "pg1200.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1200.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1200.txt"
+      },
+      "grad": 0.561263
+    },
+    {
+      "i": 73,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg1200.txt",
+      "wantRange": [
+        1259752,
+        1260598
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1200.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1200.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1200.txt"
+      },
+      "grad": 0.158551
+    },
+    {
+      "i": 74,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg1200.txt",
+      "wantRange": [
+        1259752,
+        1260598
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1200.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1200.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1200.txt"
+      },
+      "grad": 0.097296
+    },
+    {
+      "i": 75,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg1200.txt",
+      "wantRange": [
+        1259752,
+        1260598
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.008447
+    },
+    {
+      "i": 76,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg1385.txt",
+      "wantRange": [
+        156157,
+        157317
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1385.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1385.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1385.txt"
+      },
+      "grad": 0.02391
+    },
+    {
+      "i": 77,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg1385.txt",
+      "wantRange": [
+        156157,
+        157317
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1385.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 6,
+        "doc": "pg1385.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 6,
+        "doc": "pg1385.txt"
+      },
+      "grad": 0.009261
+    },
+    {
+      "i": 78,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg1385.txt",
+      "wantRange": [
+        156157,
+        157317
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1385.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1385.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1385.txt"
+      },
+      "grad": 0.017125
+    },
+    {
+      "i": 79,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg1385.txt",
+      "wantRange": [
+        156157,
+        157317
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.012302
+    },
+    {
+      "i": 80,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2569.txt",
+      "wantRange": [
+        62448,
+        63073
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2569.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "grad": 0.017339
+    },
+    {
+      "i": 81,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2569.txt",
+      "wantRange": [
+        62448,
+        63073
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2569.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "grad": 0.014201
+    },
+    {
+      "i": 82,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2569.txt",
+      "wantRange": [
+        62448,
+        63073
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2569.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "grad": 0.005608
+    },
+    {
+      "i": 83,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2569.txt",
+      "wantRange": [
+        62448,
+        63073
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2569.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "grad": 0.009971
+    },
+    {
+      "i": 84,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg3050.txt",
+      "wantRange": [
+        84512,
+        85125
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3050.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3050.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3050.txt"
+      },
+      "grad": 0.031569
+    },
+    {
+      "i": 85,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg3050.txt",
+      "wantRange": [
+        84512,
+        85125
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3050.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 3,
+        "doc": "pg3050.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 3,
+        "doc": "pg3050.txt"
+      },
+      "grad": 0.022664
+    },
+    {
+      "i": 86,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg3050.txt",
+      "wantRange": [
+        84512,
+        85125
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3050.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3050.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3050.txt"
+      },
+      "grad": 0.03455
+    },
+    {
+      "i": 87,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg3050.txt",
+      "wantRange": [
+        84512,
+        85125
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3050.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 1,
+        "doc": "pg3050.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 1,
+        "doc": "pg3050.txt"
+      },
+      "grad": 0.024589
+    },
+    {
+      "i": 88,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2199.txt",
+      "wantRange": [
+        504820,
+        505567
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2199.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "grad": 0.036122
+    },
+    {
+      "i": 89,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2199.txt",
+      "wantRange": [
+        504820,
+        505567
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2199.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "grad": 0.024155
+    },
+    {
+      "i": 90,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2199.txt",
+      "wantRange": [
+        504820,
+        505567
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2199.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "grad": 0.007474
+    },
+    {
+      "i": 91,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2199.txt",
+      "wantRange": [
+        504820,
+        505567
+      ],
+      "organism": {
+        "ok": 0,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1829.txt"
+      },
+      "vote": {
+        "ok": 0,
+        "at": 2,
+        "doc": "pg1829.txt"
+      },
+      "best": {
+        "ok": 0,
+        "at": 2,
+        "doc": "pg1829.txt"
+      },
+      "grad": 0.0025
+    },
+    {
+      "i": 92,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2791.txt",
+      "wantRange": [
+        1776,
+        2696
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2791.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2791.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2791.txt"
+      },
+      "grad": 0.021395
+    },
+    {
+      "i": 93,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2791.txt",
+      "wantRange": [
+        1776,
+        2696
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2791.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2791.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2791.txt"
+      },
+      "grad": 0.0189
+    },
+    {
+      "i": 94,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2791.txt",
+      "wantRange": [
+        1776,
+        2696
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2791.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 3,
+        "doc": "pg2791.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 3,
+        "doc": "pg2791.txt"
+      },
+      "grad": 0.014767
+    },
+    {
+      "i": 95,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2791.txt",
+      "wantRange": [
+        1776,
+        2696
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.066502
+    },
+    {
+      "i": 96,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2643.txt",
+      "wantRange": [
+        38528,
+        42203
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2643.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 6,
+        "doc": "pg2643.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 6,
+        "doc": "pg2643.txt"
+      },
+      "grad": 0.049811
+    },
+    {
+      "i": 97,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2643.txt",
+      "wantRange": [
+        38528,
+        42203
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2643.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 6,
+        "doc": "pg2643.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 6,
+        "doc": "pg2643.txt"
+      },
+      "grad": 0.019775
+    },
+    {
+      "i": 98,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2643.txt",
+      "wantRange": [
+        38528,
+        42203
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2643.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 6,
+        "doc": "pg2643.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 6,
+        "doc": "pg2643.txt"
+      },
+      "grad": 0.032252
+    },
+    {
+      "i": 99,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2643.txt",
+      "wantRange": [
+        38528,
+        42203
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.005908
+    },
+    {
+      "i": 100,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2569.txt",
+      "wantRange": [
+        349650,
+        350167
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2569.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "grad": 0.035735
+    },
+    {
+      "i": 101,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2569.txt",
+      "wantRange": [
+        349650,
+        350167
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2569.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "grad": 0.014826
+    },
+    {
+      "i": 102,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2569.txt",
+      "wantRange": [
+        349650,
+        350167
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2569.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "grad": 0.011476
+    },
+    {
+      "i": 103,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2569.txt",
+      "wantRange": [
+        349650,
+        350167
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2569.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2569.txt"
+      },
+      "grad": 0.029026
+    },
+    {
+      "i": 104,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2199.txt",
+      "wantRange": [
+        13884,
+        14413
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 7,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2199.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "grad": 0.046099
+    },
+    {
+      "i": 105,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2199.txt",
+      "wantRange": [
+        13884,
+        14413
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2199.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "grad": 0.02517
+    },
+    {
+      "i": 106,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2199.txt",
+      "wantRange": [
+        13884,
+        14413
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2199.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "grad": 0.019181
+    },
+    {
+      "i": 107,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2199.txt",
+      "wantRange": [
+        13884,
+        14413
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.015865
+    },
+    {
+      "i": 108,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg3013.txt",
+      "wantRange": [
+        86330,
+        86734
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3013.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3013.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3013.txt"
+      },
+      "grad": 0.043662
+    },
+    {
+      "i": 109,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg3013.txt",
+      "wantRange": [
+        86330,
+        86734
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3013.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3013.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3013.txt"
+      },
+      "grad": 0.039645
+    },
+    {
+      "i": 110,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg3013.txt",
+      "wantRange": [
+        86330,
+        86734
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3013.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 0,
+        "doc": "pg3013.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 0,
+        "doc": "pg3013.txt"
+      },
+      "grad": 0.028514
+    },
+    {
+      "i": 111,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg3013.txt",
+      "wantRange": [
+        86330,
+        86734
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3013.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3013.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3013.txt"
+      },
+      "grad": 0.003558
+    },
+    {
+      "i": 112,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg1866.txt",
+      "wantRange": [
+        165393,
+        166746
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1866.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1866.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1866.txt"
+      },
+      "grad": 0.027336
+    },
+    {
+      "i": 113,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg1866.txt",
+      "wantRange": [
+        165393,
+        166746
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1866.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1866.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1866.txt"
+      },
+      "grad": 0.021809
+    },
+    {
+      "i": 114,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg1866.txt",
+      "wantRange": [
+        165393,
+        166746
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.033796
+    },
+    {
+      "i": 115,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg1866.txt",
+      "wantRange": [
+        165393,
+        166746
+      ],
+      "organism": {
+        "ok": 0,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2791.txt"
+      },
+      "vote": {
+        "ok": 0,
+        "at": 3,
+        "doc": "pg2791.txt"
+      },
+      "best": {
+        "ok": 0,
+        "at": 3,
+        "doc": "pg2791.txt"
+      },
+      "grad": 0.004984
+    },
+    {
+      "i": 116,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg3013.txt",
+      "wantRange": [
+        7289,
+        7802
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3013.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3013.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3013.txt"
+      },
+      "grad": 0.025898
+    },
+    {
+      "i": 117,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg3013.txt",
+      "wantRange": [
+        7289,
+        7802
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3013.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3013.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3013.txt"
+      },
+      "grad": 0.017087
+    },
+    {
+      "i": 118,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg3013.txt",
+      "wantRange": [
+        7289,
+        7802
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3013.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3013.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3013.txt"
+      },
+      "grad": 0.013188
+    },
+    {
+      "i": 119,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg3013.txt",
+      "wantRange": [
+        7289,
+        7802
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.003439
+    },
+    {
+      "i": 120,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg1718.txt",
+      "wantRange": [
+        97688,
+        98867
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 7,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1718.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1718.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1718.txt"
+      },
+      "grad": 0.10032
+    },
+    {
+      "i": 121,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg1718.txt",
+      "wantRange": [
+        97688,
+        98867
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1718.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1718.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1718.txt"
+      },
+      "grad": 0.0389
+    },
+    {
+      "i": 122,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg1718.txt",
+      "wantRange": [
+        97688,
+        98867
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.015586
+    },
+    {
+      "i": 123,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg1718.txt",
+      "wantRange": [
+        97688,
+        98867
+      ],
+      "organism": {
+        "ok": 0,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1200.txt"
+      },
+      "vote": {
+        "ok": 0,
+        "at": 1,
+        "doc": "pg1200.txt"
+      },
+      "best": {
+        "ok": 0,
+        "at": 0,
+        "doc": "pg1200.txt"
+      },
+      "grad": 0.020492
+    },
+    {
+      "i": 124,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg3420.txt",
+      "wantRange": [
+        150213,
+        153405
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3420.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 3,
+        "doc": "pg3420.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 3,
+        "doc": "pg3420.txt"
+      },
+      "grad": 0.022236
+    },
+    {
+      "i": 125,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg3420.txt",
+      "wantRange": [
+        150213,
+        153405
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.036515
+    },
+    {
+      "i": 126,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg3420.txt",
+      "wantRange": [
+        150213,
+        153405
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.045037
+    },
+    {
+      "i": 127,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg3420.txt",
+      "wantRange": [
+        150213,
+        153405
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.003788
+    },
+    {
+      "i": 128,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg1200.txt",
+      "wantRange": [
+        1046073,
+        1052254
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1200.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1200.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1200.txt"
+      },
+      "grad": 0.031371
+    },
+    {
+      "i": 129,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg1200.txt",
+      "wantRange": [
+        1046073,
+        1052254
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 7,
+        "mode": "act",
+        "nul": false,
+        "why": "",
+        "doc": "pg1200.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1200.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1200.txt"
+      },
+      "grad": 0.54213
+    },
+    {
+      "i": 130,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg1200.txt",
+      "wantRange": [
+        1046073,
+        1052254
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.067088
+    },
+    {
+      "i": 131,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg1200.txt",
+      "wantRange": [
+        1046073,
+        1052254
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 7,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1200.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 7,
+        "doc": "pg1200.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 7,
+        "doc": "pg1200.txt"
+      },
+      "grad": 0.005482
+    },
+    {
+      "i": 132,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2162.txt",
+      "wantRange": [
+        290186,
+        291057
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2162.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2162.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2162.txt"
+      },
+      "grad": 0.043296
+    },
+    {
+      "i": 133,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2162.txt",
+      "wantRange": [
+        290186,
+        291057
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2162.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2162.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2162.txt"
+      },
+      "grad": 0.018615
+    },
+    {
+      "i": 134,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2162.txt",
+      "wantRange": [
+        290186,
+        291057
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.024137
+    },
+    {
+      "i": 135,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2162.txt",
+      "wantRange": [
+        290186,
+        291057
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.003602
+    },
+    {
+      "i": 136,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg1385.txt",
+      "wantRange": [
+        206119,
+        206581
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1385.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1385.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1385.txt"
+      },
+      "grad": 0.022909
+    },
+    {
+      "i": 137,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg1385.txt",
+      "wantRange": [
+        206119,
+        206581
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1385.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1385.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1385.txt"
+      },
+      "grad": 0.002765
+    },
+    {
+      "i": 138,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg1385.txt",
+      "wantRange": [
+        206119,
+        206581
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.006332
+    },
+    {
+      "i": 139,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg1385.txt",
+      "wantRange": [
+        206119,
+        206581
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.033151
+    },
+    {
+      "i": 140,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg3420.txt",
+      "wantRange": [
+        466993,
+        467608
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3420.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3420.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3420.txt"
+      },
+      "grad": 0.053918
+    },
+    {
+      "i": 141,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg3420.txt",
+      "wantRange": [
+        466993,
+        467608
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3420.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3420.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3420.txt"
+      },
+      "grad": 0.015815
+    },
+    {
+      "i": 142,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg3420.txt",
+      "wantRange": [
+        466993,
+        467608
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3420.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 3,
+        "doc": "pg3420.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 3,
+        "doc": "pg3420.txt"
+      },
+      "grad": 0.00744
+    },
+    {
+      "i": 143,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg3420.txt",
+      "wantRange": [
+        466993,
+        467608
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3420.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3420.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg3420.txt"
+      },
+      "grad": 0.002259
+    },
+    {
+      "i": 144,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg1792.txt",
+      "wantRange": [
+        140597,
+        144496
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.047382
+    },
+    {
+      "i": 145,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg1792.txt",
+      "wantRange": [
+        140597,
+        144496
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.053698
+    },
+    {
+      "i": 146,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg1792.txt",
+      "wantRange": [
+        140597,
+        144496
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1792.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1792.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg1792.txt"
+      },
+      "grad": 0.062119
+    },
+    {
+      "i": 147,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg1792.txt",
+      "wantRange": [
+        140597,
+        144496
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.004985
+    },
+    {
+      "i": 148,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2273.txt",
+      "wantRange": [
+        217635,
+        218331
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2273.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2273.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2273.txt"
+      },
+      "grad": 0.020172
+    },
+    {
+      "i": 149,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2273.txt",
+      "wantRange": [
+        217635,
+        218331
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2273.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2273.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2273.txt"
+      },
+      "grad": 0.013012
+    },
+    {
+      "i": 150,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2273.txt",
+      "wantRange": [
+        217635,
+        218331
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.014235
+    },
+    {
+      "i": 151,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2273.txt",
+      "wantRange": [
+        217635,
+        218331
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.00347
+    },
+    {
+      "i": 152,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2014.txt",
+      "wantRange": [
+        268209,
+        268687
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2014.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2014.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2014.txt"
+      },
+      "grad": 0.031559
+    },
+    {
+      "i": 153,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2014.txt",
+      "wantRange": [
+        268209,
+        268687
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 2,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2014.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2014.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2014.txt"
+      },
+      "grad": 0.005247
+    },
+    {
+      "i": 154,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2014.txt",
+      "wantRange": [
+        268209,
+        268687
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.012298
+    },
+    {
+      "i": 155,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2014.txt",
+      "wantRange": [
+        268209,
+        268687
+      ],
+      "organism": {
+        "ok": 0,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 0,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.007197
+    },
+    {
+      "i": 156,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "pg2199.txt",
+      "wantRange": [
+        475391,
+        476772
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 6,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2199.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "grad": 0.030386
+    },
+    {
+      "i": 157,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "pg2199.txt",
+      "wantRange": [
+        475391,
+        476772
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 7,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2199.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 2,
+        "doc": "pg2199.txt"
+      },
+      "grad": 0.018768
+    },
+    {
+      "i": 158,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "pg2199.txt",
+      "wantRange": [
+        475391,
+        476772
+      ],
+      "organism": {
+        "ok": 1,
+        "at": 7,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2199.txt"
+      },
+      "vote": {
+        "ok": 1,
+        "at": 7,
+        "doc": "pg2199.txt"
+      },
+      "best": {
+        "ok": 1,
+        "at": 7,
+        "doc": "pg2199.txt"
+      },
+      "grad": 0.01161
+    },
+    {
+      "i": 159,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "pg2199.txt",
+      "wantRange": [
+        475391,
+        476772
+      ],
+      "organism": {
+        "ok": 0,
+        "at": 7,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2384.txt"
+      },
+      "vote": {
+        "ok": 0,
+        "at": 1,
+        "doc": "pg2384.txt"
+      },
+      "best": {
+        "ok": 0,
+        "at": 1,
+        "doc": "pg2384.txt"
+      },
+      "grad": 0.032448
+    },
+    {
+      "i": 160,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 161,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 162,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 163,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 164,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 165,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 166,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 167,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 168,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 169,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 170,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 171,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 172,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 173,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 174,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 175,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 176,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 177,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 178,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 179,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 180,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 181,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 182,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 183,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 184,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 185,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 186,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 187,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 188,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 189,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 190,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 191,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 192,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 193,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 194,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 195,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 196,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 197,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 198,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 199,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 200,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.026076
+    },
+    {
+      "i": 201,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.026462
+    },
+    {
+      "i": 202,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.034988
+    },
+    {
+      "i": 203,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.036879
+    },
+    {
+      "i": 204,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.07607
+    },
+    {
+      "i": 205,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.049145
+    },
+    {
+      "i": 206,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.01799
+    },
+    {
+      "i": 207,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.023977
+    },
+    {
+      "i": 208,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.132487
+    },
+    {
+      "i": 209,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.073392
+    },
+    {
+      "i": 210,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.028564
+    },
+    {
+      "i": 211,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.05814
+    },
+    {
+      "i": 212,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.033659
+    },
+    {
+      "i": 213,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.028957
+    },
+    {
+      "i": 214,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.010296
+    },
+    {
+      "i": 215,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.022118
+    },
+    {
+      "i": 216,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.040109
+    },
+    {
+      "i": 217,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.012008
+    },
+    {
+      "i": 218,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.031425
+    },
+    {
+      "i": 219,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 220,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 221,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.016939
+    },
+    {
+      "i": 222,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 223,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.050235
+    },
+    {
+      "i": 224,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 225,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.049595
+    },
+    {
+      "i": 226,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 227,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.048204
+    },
+    {
+      "i": 228,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 229,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 230,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 231,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.008582
+    },
+    {
+      "i": 232,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.013243
+    },
+    {
+      "i": 233,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.06574
+    },
+    {
+      "i": 234,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 235,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.015579
+    },
+    {
+      "i": 236,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 237,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 238,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.016473
+    },
+    {
+      "i": 239,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    }
+  ]
+}

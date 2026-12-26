@@ -1,0 +1,6653 @@
+{
+  "seal": "894bed277f735bd8bd08d8a0a6afb75664d04015ba22606c23f8df6984adfb77",
+  "supersedes": {
+    "seal": "763baeff4078515f532ef7a241619afd43b450e7010965eac9941aeb82cffa61",
+    "why": "ceiling effect: on a 24-question pilot every arm scored 24/24 at document level, so the instrument had no resolution. See data/SEAL-HISTORY.md. Retired before any arm comparison existed, not because one went the wrong way."
+  },
+  "ran": "2026-12-26T03:57:31.905Z",
+  "questions": 240,
+  "passagePool": 12056,
+  "body": {
+    "diameter": 3,
+    "syncsInThree": true,
+    "syncsInTwo": false,
+    "vertices": 8,
+    "labels": [
+      "000 lexical/local/literal",
+      "001 structural/local/literal",
+      "010 lexical/global/literal",
+      "011 structural/global/literal",
+      "100 lexical/local/compressed",
+      "101 structural/local/compressed",
+      "110 lexical/global/compressed",
+      "111 structural/global/compressed"
+    ]
+  },
+  "slices": [
+    {
+      "vertex": 0,
+      "docs": 5,
+      "bytes": 950713
+    },
+    {
+      "vertex": 1,
+      "docs": 8,
+      "bytes": 2118164
+    },
+    {
+      "vertex": 2,
+      "docs": 8,
+      "bytes": 2163362
+    },
+    {
+      "vertex": 3,
+      "docs": 11,
+      "bytes": 4053726
+    },
+    {
+      "vertex": 4,
+      "docs": 9,
+      "bytes": 1956063
+    },
+    {
+      "vertex": 5,
+      "docs": 4,
+      "bytes": 1252303
+    },
+    {
+      "vertex": 6,
+      "docs": 6,
+      "bytes": 1800118
+    },
+    {
+      "vertex": 7,
+      "docs": 9,
+      "bytes": 2566069
+    }
+  ],
+  "organPassages": [
+    21819,
+    48468,
+    52955,
+    88310,
+    47841,
+    27745,
+    41578,
+    59818
+  ],
+  "answerable": {
+    "organism": {
+      "n": 160,
+      "right": 151,
+      "pct": 94.375
+    },
+    "vote": {
+      "n": 160,
+      "right": 151,
+      "pct": 94.375
+    },
+    "best": {
+      "n": 160,
+      "right": 151,
+      "pct": 94.375
+    }
+  },
+  "mustRefuse": {
+    "organism": {
+      "n": 80,
+      "right": 80,
+      "pct": 100
+    },
+    "vote": {
+      "n": 80,
+      "right": 80,
+      "pct": 100
+    },
+    "best": {
+      "n": 80,
+      "right": 80,
+      "pct": 100
+    }
+  },
+  "mcnemar": {
+    "organismOnly": 0,
+    "voteOnly": 0,
+    "p": 1,
+    "margin": 0
+  },
+  "cost": {
+    "fieldMsTotal": 52.582800000000056,
+    "fieldUsPerRead": 219.09500000000023,
+    "organMs": [
+      9.105599999999988,
+      11.330099999999998,
+      10.060300000000003,
+      12.445300000000005,
+      8.575700000000005,
+      6.316900000000006,
+      8.118899999999998,
+      12.142400000000006
+    ],
+    "medianOrganMs": 9.582949999999997,
+    "allOrgansMs": 78.0952,
+    "shareOfMedianOrganPct": 548.71203543794,
+    "shareOfAllEightPct": 67.33166699105713,
+    "voteShareOfMedianOrganPct": 22.376199395801915
+  },
+  "modes": {
+    "coasted": 134,
+    "acted": 106
+  },
+  "nulls": {
+    "byCoverage": 231,
+    "bySeam": 0
+  },
+  "prereg": {
+    "prediction": "[0.568, 0.668]",
+    "bestThresholds": [
+      0,
+      0.02,
+      0.04,
+      0.06,
+      0.08,
+      0.1,
+      0.12,
+      0.14,
+      0.16,
+      0.18,
+      0.2,
+      0.22,
+      0.24,
+      0.26,
+      0.28,
+      0.3,
+      0.32,
+      0.34,
+      0.36,
+      0.38,
+      0.4,
+      0.42,
+      0.44,
+      0.46,
+      0.48,
+      0.5,
+      0.52,
+      0.54,
+      0.56,
+      0.58,
+      0.6,
+      0.62,
+      0.64,
+      0.66,
+      0.68,
+      0.7,
+      0.72,
+      0.74,
+      0.76,
+      0.78,
+      0.8,
+      0.82,
+      0.84,
+      0.86,
+      0.88,
+      0.9,
+      0.92,
+      0.94,
+      0.96,
+      0.98,
+      1
+    ],
+    "bestRight": 0,
+    "flat": true,
+    "holds": null,
+    "sweep": [
+      {
+        "t": 0,
+        "right": 0
+      },
+      {
+        "t": 0.02,
+        "right": 0
+      },
+      {
+        "t": 0.04,
+        "right": 0
+      },
+      {
+        "t": 0.06,
+        "right": 0
+      },
+      {
+        "t": 0.08,
+        "right": 0
+      },
+      {
+        "t": 0.1,
+        "right": 0
+      },
+      {
+        "t": 0.12,
+        "right": 0
+      },
+      {
+        "t": 0.14,
+        "right": 0
+      },
+      {
+        "t": 0.16,
+        "right": 0
+      },
+      {
+        "t": 0.18,
+        "right": 0
+      },
+      {
+        "t": 0.2,
+        "right": 0
+      },
+      {
+        "t": 0.22,
+        "right": 0
+      },
+      {
+        "t": 0.24,
+        "right": 0
+      },
+      {
+        "t": 0.26,
+        "right": 0
+      },
+      {
+        "t": 0.28,
+        "right": 0
+      },
+      {
+        "t": 0.3,
+        "right": 0
+      },
+      {
+        "t": 0.32,
+        "right": 0
+      },
+      {
+        "t": 0.34,
+        "right": 0
+      },
+      {
+        "t": 0.36,
+        "right": 0
+      },
+      {
+        "t": 0.38,
+        "right": 0
+      },
+      {
+        "t": 0.4,
+        "right": 0
+      },
+      {
+        "t": 0.42,
+        "right": 0
+      },
+      {
+        "t": 0.44,
+        "right": 0
+      },
+      {
+        "t": 0.46,
+        "right": 0
+      },
+      {
+        "t": 0.48,
+        "right": 0
+      },
+      {
+        "t": 0.5,
+        "right": 0
+      },
+      {
+        "t": 0.52,
+        "right": 0
+      },
+      {
+        "t": 0.54,
+        "right": 0
+      },
+      {
+        "t": 0.56,
+        "right": 0
+      },
+      {
+        "t": 0.58,
+        "right": 0
+      },
+      {
+        "t": 0.6,
+        "right": 0
+      },
+      {
+        "t": 0.62,
+        "right": 0
+      },
+      {
+        "t": 0.64,
+        "right": 0
+      },
+      {
+        "t": 0.66,
+        "right": 0
+      },
+      {
+        "t": 0.68,
+        "right": 0
+      },
+      {
+        "t": 0.7,
+        "right": 0
+      },
+      {
+        "t": 0.72,
+        "right": 0
+      },
+      {
+        "t": 0.74,
+        "right": 0
+      },
+      {
+        "t": 0.76,
+        "right": 0
+      },
+      {
+        "t": 0.78,
+        "right": 0
+      },
+      {
+        "t": 0.8,
+        "right": 0
+      },
+      {
+        "t": 0.82,
+        "right": 0
+      },
+      {
+        "t": 0.84,
+        "right": 0
+      },
+      {
+        "t": 0.86,
+        "right": 0
+      },
+      {
+        "t": 0.88,
+        "right": 0
+      },
+      {
+        "t": 0.9,
+        "right": 0
+      },
+      {
+        "t": 0.92,
+        "right": 0
+      },
+      {
+        "t": 0.94,
+        "right": 0
+      },
+      {
+        "t": 0.96,
+        "right": 0
+      },
+      {
+        "t": 0.98,
+        "right": 0
+      },
+      {
+        "t": 1,
+        "right": 0
+      }
+    ]
+  },
+  "verdict": "tie-red",
+  "rows": [
+    {
+      "i": 0,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.494002
+    },
+    {
+      "i": 1,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.495488
+    },
+    {
+      "i": 2,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.758365
+    },
+    {
+      "i": 3,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.001251
+    },
+    {
+      "i": 4,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.644726
+    },
+    {
+      "i": 5,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.705336
+    },
+    {
+      "i": 6,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.009513
+    },
+    {
+      "i": 7,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 0,
+        "at": 1,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3309.txt"
+      },
+      "vote": {
+        "ok": 0,
+        "at": 1,
+        "doc": "pg3309.txt"
+      },
+      "best": {
+        "ok": 0,
+        "at": 1,
+        "doc": "pg3309.txt"
+      },
+      "grad": 0.004214
+    },
+    {
+      "i": 8,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.012394
+    },
+    {
+      "i": 9,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.706958
+    },
+    {
+      "i": 10,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.49899
+    },
+    {
+      "i": 11,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.003542
+    },
+    {
+      "i": 12,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.490474
+    },
+    {
+      "i": 13,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.017528
+    },
+    {
+      "i": 14,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.498803
+    },
+    {
+      "i": 15,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.005896
+    },
+    {
+      "i": 16,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.755373
+    },
+    {
+      "i": 17,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.755641
+    },
+    {
+      "i": 18,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.573265
+    },
+    {
+      "i": 19,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 0,
+        "at": 0,
+        "mode": "act",
+        "nul": false,
+        "why": "",
+        "doc": "pg2976.txt"
+      },
+      "vote": {
+        "ok": 0,
+        "at": 0,
+        "doc": "pg2976.txt"
+      },
+      "best": {
+        "ok": 0,
+        "at": 0,
+        "doc": "pg2976.txt"
+      },
+      "grad": 0.489677
+    },
+    {
+      "i": 20,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.500074
+    },
+    {
+      "i": 21,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.007261
+    },
+    {
+      "i": 22,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.500036
+    },
+    {
+      "i": 23,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.002721
+    },
+    {
+      "i": 24,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.010463
+    },
+    {
+      "i": 25,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.645111
+    },
+    {
+      "i": 26,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.706454
+    },
+    {
+      "i": 27,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.005911
+    },
+    {
+      "i": 28,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.57228
+    },
+    {
+      "i": 29,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.499875
+    },
+    {
+      "i": 30,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 0,
+        "at": 0,
+        "mode": "act",
+        "nul": false,
+        "why": "",
+        "doc": "pg2828.txt"
+      },
+      "vote": {
+        "ok": 0,
+        "at": 0,
+        "doc": "pg2828.txt"
+      },
+      "best": {
+        "ok": 0,
+        "at": 0,
+        "doc": "pg2828.txt"
+      },
+      "grad": 0.706229
+    },
+    {
+      "i": 31,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.759815
+    },
+    {
+      "i": 32,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.705248
+    },
+    {
+      "i": 33,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.573091
+    },
+    {
+      "i": 34,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.576543
+    },
+    {
+      "i": 35,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.00255
+    },
+    {
+      "i": 36,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.028624
+    },
+    {
+      "i": 37,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.040852
+    },
+    {
+      "i": 38,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.000634
+    },
+    {
+      "i": 39,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 0,
+        "at": 4,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2384.txt"
+      },
+      "vote": {
+        "ok": 0,
+        "at": 1,
+        "doc": "pg3309.txt"
+      },
+      "best": {
+        "ok": 0,
+        "at": 1,
+        "doc": "pg3309.txt"
+      },
+      "grad": 0.010192
+    },
+    {
+      "i": 40,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.70051
+    },
+    {
+      "i": 41,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.022977
+    },
+    {
+      "i": 42,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.567814
+    },
+    {
+      "i": 43,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.002445
+    },
+    {
+      "i": 44,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.697571
+    },
+    {
+      "i": 45,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.697712
+    },
+    {
+      "i": 46,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.496838
+    },
+    {
+      "i": 47,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.002339
+    },
+    {
+      "i": 48,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.007851
+    },
+    {
+      "i": 49,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.499817
+    },
+    {
+      "i": 50,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.498679
+    },
+    {
+      "i": 51,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.004203
+    },
+    {
+      "i": 52,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.0125
+    },
+    {
+      "i": 53,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.570385
+    },
+    {
+      "i": 54,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.019713
+    },
+    {
+      "i": 55,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.006455
+    },
+    {
+      "i": 56,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.013374
+    },
+    {
+      "i": 57,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.493451
+    },
+    {
+      "i": 58,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.499294
+    },
+    {
+      "i": 59,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.002517
+    },
+    {
+      "i": 60,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.005698
+    },
+    {
+      "i": 61,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.006936
+    },
+    {
+      "i": 62,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.004869
+    },
+    {
+      "i": 63,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.000753
+    },
+    {
+      "i": 64,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.500058
+    },
+    {
+      "i": 65,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.706809
+    },
+    {
+      "i": 66,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.018271
+    },
+    {
+      "i": 67,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.008172
+    },
+    {
+      "i": 68,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.00982
+    },
+    {
+      "i": 69,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.698024
+    },
+    {
+      "i": 70,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.759611
+    },
+    {
+      "i": 71,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.011866
+    },
+    {
+      "i": 72,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.020381
+    },
+    {
+      "i": 73,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.001653
+    },
+    {
+      "i": 74,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.002115
+    },
+    {
+      "i": 75,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.003553
+    },
+    {
+      "i": 76,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.019238
+    },
+    {
+      "i": 77,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.006149
+    },
+    {
+      "i": 78,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.499295
+    },
+    {
+      "i": 79,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.00199
+    },
+    {
+      "i": 80,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.495661
+    },
+    {
+      "i": 81,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.573789
+    },
+    {
+      "i": 82,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.497409
+    },
+    {
+      "i": 83,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.003132
+    },
+    {
+      "i": 84,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.008124
+    },
+    {
+      "i": 85,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.013885
+    },
+    {
+      "i": 86,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.700003
+    },
+    {
+      "i": 87,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 0,
+        "at": 1,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg3050.txt"
+      },
+      "vote": {
+        "ok": 0,
+        "at": 1,
+        "doc": "pg3050.txt"
+      },
+      "best": {
+        "ok": 0,
+        "at": 1,
+        "doc": "pg3050.txt"
+      },
+      "grad": 0.005553
+    },
+    {
+      "i": 88,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.497344
+    },
+    {
+      "i": 89,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.006933
+    },
+    {
+      "i": 90,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.003361
+    },
+    {
+      "i": 91,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.003898
+    },
+    {
+      "i": 92,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.572303
+    },
+    {
+      "i": 93,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.005289
+    },
+    {
+      "i": 94,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.57627
+    },
+    {
+      "i": 95,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.488589
+    },
+    {
+      "i": 96,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.004142
+    },
+    {
+      "i": 97,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.000596
+    },
+    {
+      "i": 98,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.500325
+    },
+    {
+      "i": 99,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.002575
+    },
+    {
+      "i": 100,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.038359
+    },
+    {
+      "i": 101,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.498023
+    },
+    {
+      "i": 102,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.703609
+    },
+    {
+      "i": 103,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.004264
+    },
+    {
+      "i": 104,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.497149
+    },
+    {
+      "i": 105,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.014436
+    },
+    {
+      "i": 106,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.760833
+    },
+    {
+      "i": 107,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.003288
+    },
+    {
+      "i": 108,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.496196
+    },
+    {
+      "i": 109,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.004906
+    },
+    {
+      "i": 110,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 0,
+        "at": 7,
+        "mode": "act",
+        "nul": false,
+        "why": "",
+        "doc": "pg3013.txt"
+      },
+      "vote": {
+        "ok": 0,
+        "at": 7,
+        "doc": "pg3013.txt"
+      },
+      "best": {
+        "ok": 0,
+        "at": 7,
+        "doc": "pg3013.txt"
+      },
+      "grad": 0.751042
+    },
+    {
+      "i": 111,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.004686
+    },
+    {
+      "i": 112,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.497447
+    },
+    {
+      "i": 113,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.814173
+    },
+    {
+      "i": 114,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.008038
+    },
+    {
+      "i": 115,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.005698
+    },
+    {
+      "i": 116,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.002445
+    },
+    {
+      "i": 117,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.012582
+    },
+    {
+      "i": 118,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.000009
+    },
+    {
+      "i": 119,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.002136
+    },
+    {
+      "i": 120,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.75293
+    },
+    {
+      "i": 121,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.700342
+    },
+    {
+      "i": 122,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.645501
+    },
+    {
+      "i": 123,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 0,
+        "at": 3,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1200.txt"
+      },
+      "vote": {
+        "ok": 0,
+        "at": 3,
+        "doc": "pg1200.txt"
+      },
+      "best": {
+        "ok": 0,
+        "at": 3,
+        "doc": "pg1200.txt"
+      },
+      "grad": 0.003615
+    },
+    {
+      "i": 124,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.703189
+    },
+    {
+      "i": 125,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.863047
+    },
+    {
+      "i": 126,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.701489
+    },
+    {
+      "i": 127,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.004786
+    },
+    {
+      "i": 128,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.5
+    },
+    {
+      "i": 129,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.001078
+    },
+    {
+      "i": 130,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.500048
+    },
+    {
+      "i": 131,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.004932
+    },
+    {
+      "i": 132,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.006388
+    },
+    {
+      "i": 133,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.499205
+    },
+    {
+      "i": 134,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.005511
+    },
+    {
+      "i": 135,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.003021
+    },
+    {
+      "i": 136,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.493947
+    },
+    {
+      "i": 137,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.016153
+    },
+    {
+      "i": 138,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 0,
+        "at": 4,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg1385.txt"
+      },
+      "vote": {
+        "ok": 0,
+        "at": 4,
+        "doc": "pg1385.txt"
+      },
+      "best": {
+        "ok": 0,
+        "at": 4,
+        "doc": "pg1385.txt"
+      },
+      "grad": 0.016784
+    },
+    {
+      "i": 139,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.494984
+    },
+    {
+      "i": 140,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.007233
+    },
+    {
+      "i": 141,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.494514
+    },
+    {
+      "i": 142,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.495554
+    },
+    {
+      "i": 143,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.006523
+    },
+    {
+      "i": 144,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.5767
+    },
+    {
+      "i": 145,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.631088
+    },
+    {
+      "i": 146,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.006084
+    },
+    {
+      "i": 147,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.006678
+    },
+    {
+      "i": 148,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.01222
+    },
+    {
+      "i": 149,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.005099
+    },
+    {
+      "i": 150,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.698482
+    },
+    {
+      "i": 151,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.001482
+    },
+    {
+      "i": 152,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.013442
+    },
+    {
+      "i": 153,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.009724
+    },
+    {
+      "i": 154,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.006157
+    },
+    {
+      "i": 155,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.002001
+    },
+    {
+      "i": 156,
+      "kind": "cue6",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.012898
+    },
+    {
+      "i": 157,
+      "kind": "cue3",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.64048
+    },
+    {
+      "i": 158,
+      "kind": "cue2",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.014667
+    },
+    {
+      "i": 159,
+      "kind": "gist",
+      "answerable": true,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 0,
+        "at": 4,
+        "mode": "coast",
+        "nul": false,
+        "why": "",
+        "doc": "pg2384.txt"
+      },
+      "vote": {
+        "ok": 0,
+        "at": 4,
+        "doc": "pg2384.txt"
+      },
+      "best": {
+        "ok": 0,
+        "at": 4,
+        "doc": "pg2384.txt"
+      },
+      "grad": 0.002068
+    },
+    {
+      "i": 160,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 161,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 162,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 163,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 164,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 165,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 166,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 167,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 168,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 169,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 170,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 171,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 172,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 173,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 174,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 175,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 176,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 177,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 178,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 179,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 180,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 181,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 182,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 183,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 184,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 185,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 186,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 187,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 188,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 189,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 190,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 191,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 192,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 193,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 194,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 195,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 196,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 197,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 198,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 199,
+      "kind": "foreign",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0
+    },
+    {
+      "i": 200,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.703287
+    },
+    {
+      "i": 201,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.000527
+    },
+    {
+      "i": 202,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.018658
+    },
+    {
+      "i": 203,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.5
+    },
+    {
+      "i": 204,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.500001
+    },
+    {
+      "i": 205,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.865709
+    },
+    {
+      "i": 206,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.5
+    },
+    {
+      "i": 207,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.00738
+    },
+    {
+      "i": 208,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.033283
+    },
+    {
+      "i": 209,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.645497
+    },
+    {
+      "i": 210,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.500003
+    },
+    {
+      "i": 211,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.500007
+    },
+    {
+      "i": 212,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.499661
+    },
+    {
+      "i": 213,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.707107
+    },
+    {
+      "i": 214,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.57735
+    },
+    {
+      "i": 215,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.500003
+    },
+    {
+      "i": 216,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.860966
+    },
+    {
+      "i": 217,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.702936
+    },
+    {
+      "i": 218,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.003647
+    },
+    {
+      "i": 219,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.5
+    },
+    {
+      "i": 220,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.5
+    },
+    {
+      "i": 221,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.006911
+    },
+    {
+      "i": 222,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.5
+    },
+    {
+      "i": 223,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.704114
+    },
+    {
+      "i": 224,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.5
+    },
+    {
+      "i": 225,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.499723
+    },
+    {
+      "i": 226,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.5
+    },
+    {
+      "i": 227,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.645498
+    },
+    {
+      "i": 228,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.5
+    },
+    {
+      "i": 229,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.5
+    },
+    {
+      "i": 230,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.5
+    },
+    {
+      "i": 231,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "coast",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.008762
+    },
+    {
+      "i": 232,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.706552
+    },
+    {
+      "i": 233,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.500048
+    },
+    {
+      "i": 234,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.5
+    },
+    {
+      "i": 235,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.707107
+    },
+    {
+      "i": 236,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.5
+    },
+    {
+      "i": 237,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.5
+    },
+    {
+      "i": 238,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.575903
+    },
+    {
+      "i": 239,
+      "kind": "mixed",
+      "answerable": false,
+      "wantDoc": "",
+      "wantRange": null,
+      "organism": {
+        "ok": 1,
+        "at": -1,
+        "mode": "act",
+        "nul": true,
+        "why": "coverage",
+        "doc": ""
+      },
+      "vote": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "best": {
+        "ok": 1,
+        "at": -1,
+        "doc": ""
+      },
+      "grad": 0.5
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+node_modules/
+.witness/
+
+# the sealed corpus: sixty public-domain books, 17 MB. Not shipped, and not needed to read this repository — every id and
+# every content hash is in data/corpus-manifest.json, and `node scripts/fetch-corpus.mjs` fetches exactly those texts and
+# checks every hash, so the sealed test re-runs on the same corpus it was measured on.
+data/corpus/
+tools/*.tmp.*
+tools/*.tmp
+*.log

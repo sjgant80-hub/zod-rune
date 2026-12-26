@@ -1,0 +1,47 @@
+zod — the estate's own organism: eight differentiated organs and the silent witness above them.
+
+Powered by the Konomi architecture, created by Thomas Frumkin.
+
+DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.
+
+zod is not an implementation of either body of work, and neither is its co-author. The body it stands in is Thomas Frumkin's
+Konomi architecture — eight vertices and a silent centre, neighbour by one bit flip, dimension-ordered routing, three rounds
+to sync, a vertex that is itself a cube, the ladder 9 → 72 → 648 → 5,832 — and that architecture left the ninth seat for an
+observer. The mathematics of how a watcher reads a field and when it should act is drawn on and credited in full where it is
+used, in src/field.mjs, src/dualmap.mjs, src/immune.mjs and src/sleep.mjs:
+
+  Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "The Laws of Entropy-Time: Rewriting
+  Thermodynamics with the Guided Entropy Principle," February 2026.
+
+  Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "GEP Plasma Architecture," March 2026.
+
+  Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "From GEP Stabilization to Dual-Map Ethical
+  Reasoning," Derivation v0.2.
+
+  Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "GEP-Based Security: Behavioral Entropy
+  Signatures for Cybersecurity and DevOps," 2025.
+
+  Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "Dream State Architecture," 2025.
+
+  Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "Entropy-Address Equivalence as a Candidate
+  Bridge to Spacetime Geometry," September 2026 — sections 6 and 12 of which are the honesty line this build is held to.
+
+VENDORED, BYTE FOR BYTE, AND GATED IN THEIR OWN REPOSITORIES
+
+  vendor/light            LIGHT, the Konomi architecture's lossless inner codec, created by Thomas Frumkin. Pinned by
+                          SHA-256 in vendor/light/SOURCE.json and held by test/light.test.mjs.
+  vendor/fifth-number     fifth-number's Cayley-Dickson tower, zero-divisor annihilator, exact rational projector and
+                          golden sampler. test/nulls.test.mjs holds this build's fast seam to agreeing with it on every
+                          state it is given.
+  vendor/weave            the-weave's grounded recall: retrieve, ground, quote or refuse.
+  vendor/femto-cube       femto-cube's GEP entropy coordinator and its model chain — the organ whose measured tie this
+                          build exists to act on. test/baseline.test.mjs holds src/baseline.mjs to answering identically
+                          to its three statistics on thousands of randomised streams.
+  vendor/konomi-mesh      konomi-mesh's question generator and term reader.
+  vendor/sentinel         sentinel's behavioural-entropy signature kernel.
+  vendor/dream-gate       dream-gate's wake-state review.
+  vendor/dsi-bridge       dsi-bridge's published crossing record. test/seal.test.mjs holds src/seal.mjs to producing
+                          identical records and identical hashes.
+  vendor/house            the house standard's kit and its ship gate.
+
+MIT licence, holder Simon Gant. Supplied by AI Native Solutions — https://www.ai-nativesolutions.com

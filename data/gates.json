@@ -1,0 +1,112 @@
+{
+ "witness": "v0.6",
+ "total": 609,
+ "killed": 609,
+ "clean": true,
+ "files": {
+  "src/addr.mjs": {
+   "total": 34,
+   "killed": 34,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/baseline.mjs": {
+   "total": 7,
+   "killed": 7,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/seal.mjs": {
+   "total": 21,
+   "killed": 21,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/nulls.mjs": {
+   "total": 43,
+   "killed": 43,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/dualmap.mjs": {
+   "total": 29,
+   "killed": 29,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/field.mjs": {
+   "total": 55,
+   "killed": 55,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/organ.mjs": {
+   "total": 58,
+   "killed": 58,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/wire.mjs": {
+   "total": 50,
+   "killed": 50,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/corpus.mjs": {
+   "total": 28,
+   "killed": 28,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/receipt.mjs": {
+   "total": 43,
+   "killed": 43,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/immune.mjs": {
+   "total": 35,
+   "killed": 35,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/sleep.mjs": {
+   "total": 16,
+   "killed": 16,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/claims.mjs": {
+   "total": 103,
+   "killed": 103,
+   "ignored": 0,
+   "clean": true
+  },
+  "genome/cell.mjs": {
+   "total": 3,
+   "killed": 3,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/organism.mjs": {
+   "total": 84,
+   "killed": 84,
+   "ignored": 0,
+   "clean": true
+  }
+ },
+ "nothingToMutate": {
+  "src/coding.mjs": "the LIGHT code-length reading: its behaviour is the vendored codec's, which is gated in konomi-tongue; the file is the dictionary plumbing around it and its fallback is exercised by test/organ.test.mjs",
+  "vendor/fifth-number/**": "fifth-number's Cayley-Dickson tower, annihilator, exact projector and golden sampler, byte for byte; gated in fifth-number. test/nulls.test.mjs holds this build's fast seam to agreeing with it on every state.",
+  "vendor/weave/recall.mjs": "the-weave's grounded recall, byte for byte; gated in the-weave",
+  "vendor/sentinel/**": "sentinel's behavioural-entropy kernel, byte for byte; gated in sentinel",
+  "vendor/dream-gate/kernel.mjs": "dream-gate's wake-state review, byte for byte; gated in dream-gate",
+  "vendor/dsi-bridge/assertion.mjs": "dsi-bridge's crossing record, byte for byte; gated in dsi-bridge. test/seal.test.mjs holds src/seal.mjs to producing identical records and hashes.",
+  "vendor/femto-cube/**": "femto-cube's coordinator and model chain, byte for byte; gated in femto-cube. test/baseline.test.mjs holds src/baseline.mjs to answering identically to its three statistics.",
+  "vendor/konomi-mesh/**": "konomi-mesh's question generator and its term reader, byte for byte; gated in konomi-mesh",
+  "bin/**, scripts/**": "the processes and the runners: they orchestrate the kernels above and hold no logic a mutation could hide in. What they measure is recorded in data/ and ruled on by src/claims.mjs, which is gated.",
+  "genome/io.mjs, judge.mjs, lane.mjs, health.mjs, tombstone.mjs": "the estate genome's hook template, byte for byte; gated in estate-genome",
+  "vendor/house/**": "the house kit and its ship gate, byte for byte; gated in house-standard",
+  "vendor/light/**": "LIGHT (pinned by SHA-256 in vendor/light/SOURCE.json, held by test/light.test.mjs) and its store shim, byte for byte; the shim is mutation-gated in house-standard, the codec in konomi-tongue"
+ }
+}

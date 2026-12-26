@@ -1,0 +1,34 @@
+[
+  {
+    "documents": 8,
+    "millionChars": 3.67,
+    "passagesAllOrgans": 395540,
+    "medianOrganMs": 0.0779,
+    "plusOneMs": 0.039,
+    "sharePct": 49.99
+  },
+  {
+    "documents": 15,
+    "millionChars": 5.32,
+    "passagesAllOrgans": 586380,
+    "medianOrganMs": 0.0492,
+    "plusOneMs": 0.0354,
+    "sharePct": 71.86
+  },
+  {
+    "documents": 30,
+    "millionChars": 10.68,
+    "passagesAllOrgans": 1122428,
+    "medianOrganMs": 0.1404,
+    "plusOneMs": 0.0407,
+    "sharePct": 29.01
+  },
+  {
+    "documents": 60,
+    "millionChars": 16.86,
+    "passagesAllOrgans": 1757164,
+    "medianOrganMs": 0.1021,
+    "plusOneMs": 0.0626,
+    "sharePct": 61.27
+  }
+]
