@@ -60,7 +60,7 @@ function renderHeadline() {
     row('and why that is', 'the task admits almost no ambiguity', `A cue of rare words usually has exactly one passage in ${n2(s.passagePool)} that holds them. The organs differ in how surely they find it, rarely in which one they find.`),
     row('the named fix', 'for the next round', 'Either the task must admit real ambiguity, or the organs must be differentiated so that they pick different passages — not only differ in confidence.'),
     row('the cost red', `${pct1(c.shareOfMedianPct)} of one organ`, `It is ${pct1(c.shareOfAllEightPct)} of all eight together and ${n2(c.arithmetic && c.arithmetic.total)} arithmetic operations a question, fixed whatever the corpus size. The bar as written was still missed.`),
-    row('the show of hands', 'why it is the baseline', 'femto-cube round 5 measured that eight flat readers of one bag of words add nothing beyond a vote. That red is what this build acts on, so the vote is the thing to beat.'),
+    row('the show of hands', 'why it is the baseline', 'femto-cube round 5 measured that eight flat readers of one bag of words do no better than a vote: the whole equalled the best part. That red is what this build acts on, so the vote is the thing to beat.'),
   ].join('');
 }
 
